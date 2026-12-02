@@ -1,0 +1,28 @@
+{
+ "case": "01.03a-partial_receipt",
+ "cost_usd": 0.0186522,
+ "duration_ms": 4869,
+ "effort": null,
+ "key": "28a06e2aeed6db6f",
+ "model": "opus",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "558490000",
+    "reason": "The line bills 'Deutsches Verwaltungsblatt', which is the DVBl journal on item 10. Item 30 has the same price but is a different journal (NVwZ), so it does not apply. Note: item 10 shows 0 received so far."
+   },
+   {
+    "confidence": "high",
+    "item_no": 20,
+    "line_id": "Versandkosten",
+    "reason": "Versandkosten (shipping costs) means the same as Porto (postage) for the journal subscription. That postage was ordered as item 20, and the amount and quantity also match."
+   }
+  ]
+ },
+ "prompt": "Supplier: Verlag Hollmann GmbH\nInvoice RE-0203-2026, purchase order 4500000112\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"558490000\",\n  \"description\": \"Deutsches Verwaltungsblatt\",\n  \"seller_item_id\": \"55849000\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"152.34\"\n },\n {\n  \"line_id\": \"Versandkosten\",\n  \"description\": \"Versandkosten\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"17.94\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"DVBl Deutsches Verwaltungsblatt, Hefte 13-24/2016\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"152.34\",\n  \"ordered\": \"1\",\n  \"received\": \"0\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Porto Zeitschriftenabo\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"17.94\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 30,\n  \"description\": \"NVwZ Neue Zeitschrift fuer Verwaltungsrecht, Hefte 13-24/2016\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"152.34\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-opus-5-5"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "case": "01.01a-prior_invoice",
+ "cost_usd": 0.0075601,
+ "duration_ms": 2601,
+ "effort": null,
+ "key": "bb88865b66293b77",
+ "model": "sonnet",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "low",
+    "item_no": 10,
+    "line_id": "Zeitschrift [...]",
+    "reason": "Description is truncated, but it is a magazine (Zeitschrift) and the price 288.79 matches the subscription item 10. Item 10 was already invoiced 1 of 1, so this may be a duplicate billing. Price alone is only a hint, so confidence is low."
+   },
+   {
+    "confidence": "high",
+    "item_no": 20,
+    "line_id": "Porto + Versandkosten",
+    "reason": "Postage and shipping costs correspond to the order item 'Versandpauschale Abo' (item 20), which has not been invoiced yet. Item 30 has the same price but is a special issue, not shipping."
+   }
+  ]
+ },
+ "prompt": "Supplier: Fachverlag Kappel KG\nInvoice RE-0107-2026, purchase order 4500000107\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"Zeitschrift [...]\",\n  \"description\": \"Zeitschrift [...]\",\n  \"seller_item_id\": \"246\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"288.79\"\n },\n {\n  \"line_id\": \"Porto + Versandkosten\",\n  \"description\": \"Porto + Versandkosten\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"26.07\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Abo Fachzeitschrift Verwaltung, Jahresbezug Inland\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"288.79\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"1\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Versandpauschale Abo\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"26.07\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 30,\n  \"description\": \"Sonderheft Vergaberecht (Abo-Beilage)\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"26.07\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ]
+}

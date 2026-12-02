@@ -1,0 +1,46 @@
+{
+ "case": "01.12a-prior_invoice",
+ "cost_usd": 0.0009980100000000001,
+ "duration_ms": 6377,
+ "effort": null,
+ "key": "75284287924cb8fe",
+ "model": "haiku",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "0010",
+    "reason": "Keyboard/mouse set, white, 12.52 each. Order item 10 is the wireless keyboard-and-mouse set in white at the same price. Ordered 1, received 1, not yet invoiced."
+   },
+   {
+    "confidence": "high",
+    "item_no": 20,
+    "line_id": "0020",
+    "reason": "Logitech MX Master mouse, qty 2, 63.45 each. Matches order item 20. Note: order item 20 is already fully invoiced (ordered 2, invoiced_before 2), so this line may be a duplicate billing and should be checked before payment."
+   },
+   {
+    "confidence": "high",
+    "item_no": 30,
+    "line_id": "0030",
+    "reason": "Keyboard with German layout (Tastatur Deutsch), qty 2, 47.82 each. Matches order item 30 (QWERTZ, German layout). Not item 60, which is the US layout."
+   },
+   {
+    "confidence": "high",
+    "item_no": 40,
+    "line_id": "0040",
+    "reason": "Beschaffungspauschale (procurement fee) at 11.75. This is the same charge as order item 40 (Bearbeitungsgebuehr Beschaffung), which is on the order at the same price, so it is not an off-order surcharge."
+   },
+   {
+    "confidence": "high",
+    "item_no": 50,
+    "line_id": "0050",
+    "reason": "Lieferkosten (delivery costs) at 9.8. This is the same charge as order item 50 (Fracht, freight), which is on the order at the same price."
+   }
+  ]
+ },
+ "prompt": "Supplier: IT-Handel Conrad Sued GmbH\nInvoice RE-0907-2026, purchase order 4500000184\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"0010\",\n  \"description\": \"Keyboard/Maus - weiß\",\n  \"seller_item_id\": \"CUF-90541432\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"12.52\"\n },\n {\n  \"line_id\": \"0020\",\n  \"description\": \"MX Master\",\n  \"seller_item_id\": \"CUF-90597289\",\n  \"quantity\": \"2\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"63.45\"\n },\n {\n  \"line_id\": \"0030\",\n  \"description\": \"Tastatur Deutsch\",\n  \"seller_item_id\": \"CUF-90271291\",\n  \"quantity\": \"2\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"47.82\"\n },\n {\n  \"line_id\": \"0040\",\n  \"description\": \"Beschaffungspauschale\",\n  \"seller_item_id\": \"51001\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"11.75\"\n },\n {\n  \"line_id\": \"0050\",\n  \"description\": \"Lieferkosten\",\n  \"seller_item_id\": \"51010\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"9.8\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Tastatur-Maus-Set kabellos, weiss\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"12.52\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Maus Logitech MX Master\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"63.45\",\n  \"ordered\": \"2\",\n  \"received\": \"2\",\n  \"invoiced_before\": \"2\"\n },\n {\n  \"item_no\": 30,\n  \"description\": \"Tastatur QWERTZ (deutsches Layout)\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"47.82\",\n  \"ordered\": \"2\",\n  \"received\": \"2\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 40,\n  \"description\": \"Bearbeitungsgebuehr Beschaffung\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"11.75\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 50,\n  \"description\": \"Fracht\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"9.8\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 60,\n  \"description\": \"Tastatur QWERTY (US-Layout)\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"47.82\",\n  \"ordered\": \"2\",\n  \"received\": \"2\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ]
+}

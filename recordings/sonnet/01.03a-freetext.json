@@ -1,0 +1,28 @@
+{
+ "case": "01.03a-freetext",
+ "cost_usd": 0.0068101,
+ "duration_ms": 2097,
+ "effort": null,
+ "key": "b3f561c5ad2c5ff0",
+ "model": "sonnet",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "558490000",
+    "reason": "Deutsches Verwaltungsblatt matches DVBl item 10; NVwZ is a different journal."
+   },
+   {
+    "confidence": "high",
+    "item_no": 20,
+    "line_id": "Versandkosten",
+    "reason": "Shipping costs (Versandkosten) correspond to the Porto Zeitschriftenabo postage item 20, which is on the order with the same price."
+   }
+  ]
+ },
+ "prompt": "Supplier: Verlag Hollmann GmbH\nInvoice RE-0201-2026, purchase order 4500000111\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"558490000\",\n  \"description\": \"Deutsches Verwaltungsblatt\",\n  \"seller_item_id\": \"55849000\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"152.34\"\n },\n {\n  \"line_id\": \"Versandkosten\",\n  \"description\": \"Versandkosten\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"17.94\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"DVBl Deutsches Verwaltungsblatt, Hefte 13-24/2016\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"152.34\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Porto Zeitschriftenabo\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"17.94\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 30,\n  \"description\": \"NVwZ Neue Zeitschrift fuer Verwaltungsrecht, Hefte 13-24/2016\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"152.34\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ]
+}

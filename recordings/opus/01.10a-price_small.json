@@ -1,0 +1,22 @@
+{
+ "case": "01.10a-price_small",
+ "cost_usd": 0.0112642,
+ "duration_ms": 2007,
+ "effort": null,
+ "key": "9748d77aa967427b",
+ "model": "opus",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "1",
+    "reason": "'Drehstuhl' (swivel chair) corresponds to item 10 Buerodrehstuhl; item 20 is a stackable visitor chair, not a swivel chair. Quantity 10 matches; price slightly higher (221.27 vs 218)."
+   }
+  ]
+ },
+ "prompt": "Supplier: Bueromoebel Albers GmbH\nInvoice RE-0704-2026, purchase order 4500000161\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"1\",\n  \"description\": \"Drehstuhl\",\n  \"seller_item_id\": \"AL281982\",\n  \"quantity\": \"10\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"221.27\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Buerodrehstuhl, Bezug blau 10-301\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"218\",\n  \"ordered\": \"10\",\n  \"received\": \"10\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Besucherstuhl stapelbar, Bezug blau 10-301\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"218\",\n  \"ordered\": \"10\",\n  \"received\": \"10\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-opus-5-5"
+ ]
+}

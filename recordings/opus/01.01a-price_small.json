@@ -1,0 +1,28 @@
+{
+ "case": "01.01a-price_small",
+ "cost_usd": 0.026152,
+ "duration_ms": 5003,
+ "effort": null,
+ "key": "800ac4a9dda3346c",
+ "model": "opus",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "Zeitschrift [...]",
+    "reason": "The line bills a journal ('Zeitschrift'), which matches the annual journal subscription on item 10. The price (293.12 vs 288.79) is close to the order price, while the special issue (item 30) is priced far lower at 26.07."
+   },
+   {
+    "confidence": "high",
+    "item_no": 20,
+    "line_id": "Porto + Versandkosten",
+    "reason": "Postage and shipping costs correspond to the ordered subscription shipping flat fee (Versandpauschale Abo) on item 20. The amount of 26.07 also matches exactly."
+   }
+  ]
+ },
+ "prompt": "Supplier: Fachverlag Kappel KG\nInvoice RE-0104-2026, purchase order 4500000104\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"Zeitschrift [...]\",\n  \"description\": \"Zeitschrift [...]\",\n  \"seller_item_id\": \"246\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"293.12\"\n },\n {\n  \"line_id\": \"Porto + Versandkosten\",\n  \"description\": \"Porto + Versandkosten\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"26.07\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Abo Fachzeitschrift Verwaltung, Jahresbezug Inland\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"288.79\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Versandpauschale Abo\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"26.07\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 30,\n  \"description\": \"Sonderheft Vergaberecht (Abo-Beilage)\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"26.07\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-opus-5-5"
+ ]
+}

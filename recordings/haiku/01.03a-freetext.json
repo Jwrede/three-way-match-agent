@@ -1,0 +1,28 @@
+{
+ "case": "01.03a-freetext",
+ "cost_usd": 0.00068901,
+ "duration_ms": 5648,
+ "effort": null,
+ "key": "6160231a22900fad",
+ "model": "haiku",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "558490000",
+    "reason": "Invoice describes Deutsches Verwaltungsblatt, which matches order item 10 (DVBl Deutsches Verwaltungsblatt, Hefte 13-24/2016). Same unit and net price. Order item 30 is NVwZ, a different journal, so it is not a match."
+   },
+   {
+    "confidence": "low",
+    "item_no": 20,
+    "line_id": "Versandkosten",
+    "reason": "Versandkosten (shipping charge) corresponds to the order item 'Porto Zeitschriftenabo' (postage for the subscription), with the same unit and net price of 17.94. This is a shipping charge rather than a product line, so it is only a low-confidence match and should be checked by a reviewer against the terms of the order."
+   }
+  ]
+ },
+ "prompt": "Supplier: Verlag Hollmann GmbH\nInvoice RE-0201-2026, purchase order 4500000111\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"558490000\",\n  \"description\": \"Deutsches Verwaltungsblatt\",\n  \"seller_item_id\": \"55849000\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"152.34\"\n },\n {\n  \"line_id\": \"Versandkosten\",\n  \"description\": \"Versandkosten\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"17.94\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"DVBl Deutsches Verwaltungsblatt, Hefte 13-24/2016\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"152.34\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Porto Zeitschriftenabo\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"17.94\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 30,\n  \"description\": \"NVwZ Neue Zeitschrift fuer Verwaltungsrecht, Hefte 13-24/2016\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"152.34\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ]
+}

@@ -1,0 +1,433 @@
+po_ID;itemNo;description;supplierPartNo;quantity;unit;netPrice
+4500000101;10;Zeitschrift [...];246;1;XPP;288.79
+4500000101;20;Porto + Versandkosten;;1;XPP;26.07
+4500000102;10;Abo Fachzeitschrift Verwaltung, Jahresbezug Inland;;1;XPP;288.79
+4500000102;20;Versandpauschale Abo;;1;XPP;26.07
+4500000102;30;Sonderheft Vergaberecht (Abo-Beilage);;1;XPP;26.07
+4500000103;10;Abo Fachzeitschrift Verwaltung, Jahresbezug Inland;;1;XPP;288.79
+4500000103;20;Versandpauschale Abo;;1;XPP;26.07
+4500000103;30;Sonderheft Vergaberecht (Abo-Beilage);;1;XPP;26.07
+4500000104;10;Abo Fachzeitschrift Verwaltung, Jahresbezug Inland;;1;XPP;288.79
+4500000104;20;Versandpauschale Abo;;1;XPP;26.07
+4500000104;30;Sonderheft Vergaberecht (Abo-Beilage);;1;XPP;26.07
+4500000105;10;Abo Fachzeitschrift Verwaltung, Jahresbezug Inland;;1;XPP;288.79
+4500000105;20;Versandpauschale Abo;;1;XPP;26.07
+4500000105;30;Sonderheft Vergaberecht (Abo-Beilage);;1;XPP;26.07
+4500000106;10;Abo Fachzeitschrift Verwaltung, Jahresbezug Inland;;1;XPP;288.79
+4500000106;20;Versandpauschale Abo;;1;XPP;26.07
+4500000106;30;Sonderheft Vergaberecht (Abo-Beilage);;1;XPP;26.07
+4500000107;10;Abo Fachzeitschrift Verwaltung, Jahresbezug Inland;;1;XPP;288.79
+4500000107;20;Versandpauschale Abo;;1;XPP;26.07
+4500000107;30;Sonderheft Vergaberecht (Abo-Beilage);;1;XPP;26.07
+4500000108;10;Abo Fachzeitschrift Verwaltung, Jahresbezug Inland;;1;XPP;288.79
+4500000108;20;Versandpauschale Abo;;1;XPP;26.07
+4500000108;30;Sonderheft Vergaberecht (Abo-Beilage);;1;XPP;26.07
+4500000109;10;Abo Fachzeitschrift Verwaltung, Jahresbezug Inland;;1;XPP;288.79
+4500000109;20;Versandpauschale Abo;;1;XPP;26.07
+4500000109;30;Sonderheft Vergaberecht (Abo-Beilage);;1;XPP;26.07
+4500000110;10;Deutsches Verwaltungsblatt;55849000;1;XPP;152.34
+4500000110;20;Versandkosten;;1;XPP;17.94
+4500000111;10;DVBl Deutsches Verwaltungsblatt, Hefte 13-24/2016;;1;XPP;152.34
+4500000111;20;Porto Zeitschriftenabo;;1;XPP;17.94
+4500000111;30;NVwZ Neue Zeitschrift fuer Verwaltungsrecht, Hefte 13-24/2016;;1;XPP;152.34
+4500000112;10;DVBl Deutsches Verwaltungsblatt, Hefte 13-24/2016;;1;XPP;152.34
+4500000112;20;Porto Zeitschriftenabo;;1;XPP;17.94
+4500000112;30;NVwZ Neue Zeitschrift fuer Verwaltungsrecht, Hefte 13-24/2016;;1;XPP;152.34
+4500000113;10;DVBl Deutsches Verwaltungsblatt, Hefte 13-24/2016;;1;XPP;152.34
+4500000113;20;Porto Zeitschriftenabo;;1;XPP;17.94
+4500000113;30;NVwZ Neue Zeitschrift fuer Verwaltungsrecht, Hefte 13-24/2016;;1;XPP;152.34
+4500000114;10;DVBl Deutsches Verwaltungsblatt, Hefte 13-24/2016;;1;XPP;152.34
+4500000114;20;Porto Zeitschriftenabo;;1;XPP;17.94
+4500000114;30;NVwZ Neue Zeitschrift fuer Verwaltungsrecht, Hefte 13-24/2016;;1;XPP;152.34
+4500000115;10;DVBl Deutsches Verwaltungsblatt, Hefte 13-24/2016;;1;XPP;152.34
+4500000115;20;Porto Zeitschriftenabo;;1;XPP;17.94
+4500000115;30;NVwZ Neue Zeitschrift fuer Verwaltungsrecht, Hefte 13-24/2016;;1;XPP;152.34
+4500000116;10;DVBl Deutsches Verwaltungsblatt, Hefte 13-24/2016;;1;XPP;152.34
+4500000116;20;Porto Zeitschriftenabo;;1;XPP;17.94
+4500000116;30;NVwZ Neue Zeitschrift fuer Verwaltungsrecht, Hefte 13-24/2016;;1;XPP;152.34
+4500000117;10;DVBl Deutsches Verwaltungsblatt, Hefte 13-24/2016;;1;XPP;152.34
+4500000117;20;Porto Zeitschriftenabo;;1;XPP;17.94
+4500000117;30;NVwZ Neue Zeitschrift fuer Verwaltungsrecht, Hefte 13-24/2016;;1;XPP;152.34
+4500000118;10;DVBl Deutsches Verwaltungsblatt, Hefte 13-24/2016;;1;XPP;152.34
+4500000118;20;Porto Zeitschriftenabo;;1;XPP;17.94
+4500000118;30;NVwZ Neue Zeitschrift fuer Verwaltungsrecht, Hefte 13-24/2016;;1;XPP;152.34
+4500000119;10;Seminar;;5;DAY;1340
+4500000119;20;Raumkosten;;5;DAY;300
+4500000119;30;Reisekostenpauschale;;5;XPP;90
+4500000119;40;Seminarunterlagen;;11;XPP;20
+4500000120;10;Inhouse-Schulung Projektmanagement (Trainertage);;5;DAY;1340
+4500000120;20;Seminarraum inkl. Technik, je Tag;;5;DAY;300
+4500000120;30;Reisekosten Trainer pauschal;;5;XPP;90
+4500000120;40;Teilnehmerunterlagen gedruckt;;11;XPP;20
+4500000120;50;Zertifikatspruefung je Teilnehmer;;11;XPP;20
+4500000121;10;Inhouse-Schulung Projektmanagement (Trainertage);;5;DAY;1340
+4500000121;20;Seminarraum inkl. Technik, je Tag;;5;DAY;300
+4500000121;30;Reisekosten Trainer pauschal;;5;XPP;90
+4500000121;40;Teilnehmerunterlagen gedruckt;;11;XPP;20
+4500000121;50;Zertifikatspruefung je Teilnehmer;;11;XPP;20
+4500000122;10;Inhouse-Schulung Projektmanagement (Trainertage);;5;DAY;1340
+4500000122;20;Seminarraum inkl. Technik, je Tag;;5;DAY;300
+4500000122;30;Reisekosten Trainer pauschal;;5;XPP;90
+4500000122;40;Teilnehmerunterlagen gedruckt;;11;XPP;20
+4500000122;50;Zertifikatspruefung je Teilnehmer;;11;XPP;20
+4500000123;10;Inhouse-Schulung Projektmanagement (Trainertage);;5;DAY;1340
+4500000123;20;Seminarraum inkl. Technik, je Tag;;5;DAY;300
+4500000123;30;Reisekosten Trainer pauschal;;5;XPP;90
+4500000123;40;Teilnehmerunterlagen gedruckt;;11;XPP;20
+4500000123;50;Zertifikatspruefung je Teilnehmer;;11;XPP;20
+4500000124;10;Inhouse-Schulung Projektmanagement (Trainertage);;5;DAY;1340
+4500000124;20;Seminarraum inkl. Technik, je Tag;;5;DAY;300
+4500000124;30;Reisekosten Trainer pauschal;;5;XPP;90
+4500000124;40;Teilnehmerunterlagen gedruckt;;11;XPP;20
+4500000124;50;Zertifikatspruefung je Teilnehmer;;11;XPP;20
+4500000125;10;Inhouse-Schulung Projektmanagement (Trainertage);;5;DAY;1340
+4500000125;20;Seminarraum inkl. Technik, je Tag;;5;DAY;300
+4500000125;30;Reisekosten Trainer pauschal;;5;XPP;90
+4500000125;40;Teilnehmerunterlagen gedruckt;;11;XPP;20
+4500000125;50;Zertifikatspruefung je Teilnehmer;;11;XPP;20
+4500000126;10;Inhouse-Schulung Projektmanagement (Trainertage);;5;DAY;1340
+4500000126;20;Seminarraum inkl. Technik, je Tag;;5;DAY;300
+4500000126;30;Reisekosten Trainer pauschal;;5;XPP;90
+4500000126;40;Teilnehmerunterlagen gedruckt;;11;XPP;20
+4500000126;50;Zertifikatspruefung je Teilnehmer;;11;XPP;20
+4500000127;10;Inhouse-Schulung Projektmanagement (Trainertage);;5;DAY;1340
+4500000127;20;Seminarraum inkl. Technik, je Tag;;5;DAY;300
+4500000127;30;Reisekosten Trainer pauschal;;5;XPP;90
+4500000127;40;Teilnehmerunterlagen gedruckt;;11;XPP;20
+4500000127;50;Zertifikatspruefung je Teilnehmer;;11;XPP;20
+4500000128;10;Inhouse-Schulung Projektmanagement (Trainertage);;5;DAY;1340
+4500000128;20;Seminarraum inkl. Technik, je Tag;;5;DAY;300
+4500000128;30;Reisekosten Trainer pauschal;;5;XPP;90
+4500000128;40;Teilnehmerunterlagen gedruckt;;11;XPP;20
+4500000128;50;Zertifikatspruefung je Teilnehmer;;11;XPP;20
+4500000129;10;Servicegebühren A;;1;MON;17.24
+4500000129;20;Servicegebühren B;;1;MON;16704.07
+4500000129;30;Servicegebühren C;;1;MON;5.21
+4500000129;40;Servicegebühren D;;1;MON;282.36
+4500000129;50;Servicegebühren E;;1;MON;386.68
+4500000129;60;Servicegebühren F;;1;MON;535.11
+4500000129;70;Servicegebühren G;;1;MON;306.05
+4500000130;10;Betriebsservice Rechenzentrum, Leistungsschein A (Monat);;1;MON;17.24
+4500000130;20;Betriebsservice Rechenzentrum, Leistungsschein B (Monat);;1;MON;16704.07
+4500000130;30;Betriebsservice Rechenzentrum, Leistungsschein C (Monat);;1;MON;5.21
+4500000130;40;Betriebsservice Rechenzentrum, Leistungsschein D (Monat);;1;MON;282.36
+4500000130;50;Betriebsservice Rechenzentrum, Leistungsschein E (Monat);;1;MON;386.68
+4500000130;60;Betriebsservice Rechenzentrum, Leistungsschein F (Monat);;1;MON;535.11
+4500000130;70;Betriebsservice Rechenzentrum, Leistungsschein G (Monat);;1;MON;306.05
+4500000130;80;Betriebsservice Rechenzentrum, Leistungsschein H (Monat);;1;MON;306.05
+4500000131;10;Betriebsservice Rechenzentrum, Leistungsschein A (Monat);;1;MON;17.24
+4500000131;20;Betriebsservice Rechenzentrum, Leistungsschein B (Monat);;1;MON;16704.07
+4500000131;30;Betriebsservice Rechenzentrum, Leistungsschein C (Monat);;1;MON;5.21
+4500000131;40;Betriebsservice Rechenzentrum, Leistungsschein D (Monat);;1;MON;282.36
+4500000131;50;Betriebsservice Rechenzentrum, Leistungsschein E (Monat);;1;MON;386.68
+4500000131;60;Betriebsservice Rechenzentrum, Leistungsschein F (Monat);;1;MON;535.11
+4500000131;70;Betriebsservice Rechenzentrum, Leistungsschein G (Monat);;1;MON;306.05
+4500000131;80;Betriebsservice Rechenzentrum, Leistungsschein H (Monat);;1;MON;306.05
+4500000132;10;Betriebsservice Rechenzentrum, Leistungsschein A (Monat);;1;MON;17.24
+4500000132;20;Betriebsservice Rechenzentrum, Leistungsschein B (Monat);;1;MON;16704.07
+4500000132;30;Betriebsservice Rechenzentrum, Leistungsschein C (Monat);;1;MON;5.21
+4500000132;40;Betriebsservice Rechenzentrum, Leistungsschein D (Monat);;1;MON;282.36
+4500000132;50;Betriebsservice Rechenzentrum, Leistungsschein E (Monat);;1;MON;386.68
+4500000132;60;Betriebsservice Rechenzentrum, Leistungsschein F (Monat);;1;MON;535.11
+4500000132;70;Betriebsservice Rechenzentrum, Leistungsschein G (Monat);;1;MON;306.05
+4500000132;80;Betriebsservice Rechenzentrum, Leistungsschein H (Monat);;1;MON;306.05
+4500000133;10;Betriebsservice Rechenzentrum, Leistungsschein A (Monat);;1;MON;17.24
+4500000133;20;Betriebsservice Rechenzentrum, Leistungsschein B (Monat);;1;MON;16704.07
+4500000133;30;Betriebsservice Rechenzentrum, Leistungsschein C (Monat);;1;MON;5.21
+4500000133;40;Betriebsservice Rechenzentrum, Leistungsschein D (Monat);;1;MON;282.36
+4500000133;50;Betriebsservice Rechenzentrum, Leistungsschein E (Monat);;1;MON;386.68
+4500000133;60;Betriebsservice Rechenzentrum, Leistungsschein F (Monat);;1;MON;535.11
+4500000133;70;Betriebsservice Rechenzentrum, Leistungsschein G (Monat);;1;MON;306.05
+4500000133;80;Betriebsservice Rechenzentrum, Leistungsschein H (Monat);;1;MON;306.05
+4500000134;10;Betriebsservice Rechenzentrum, Leistungsschein A (Monat);;1;MON;17.24
+4500000134;20;Betriebsservice Rechenzentrum, Leistungsschein B (Monat);;1;MON;16704.07
+4500000134;30;Betriebsservice Rechenzentrum, Leistungsschein C (Monat);;1;MON;5.21
+4500000134;40;Betriebsservice Rechenzentrum, Leistungsschein D (Monat);;1;MON;282.36
+4500000134;50;Betriebsservice Rechenzentrum, Leistungsschein E (Monat);;1;MON;386.68
+4500000134;60;Betriebsservice Rechenzentrum, Leistungsschein F (Monat);;1;MON;535.11
+4500000134;70;Betriebsservice Rechenzentrum, Leistungsschein G (Monat);;1;MON;306.05
+4500000134;80;Betriebsservice Rechenzentrum, Leistungsschein H (Monat);;1;MON;306.05
+4500000135;10;Betriebsservice Rechenzentrum, Leistungsschein A (Monat);;1;MON;17.24
+4500000135;20;Betriebsservice Rechenzentrum, Leistungsschein B (Monat);;1;MON;16704.07
+4500000135;30;Betriebsservice Rechenzentrum, Leistungsschein C (Monat);;1;MON;5.21
+4500000135;40;Betriebsservice Rechenzentrum, Leistungsschein D (Monat);;1;MON;282.36
+4500000135;50;Betriebsservice Rechenzentrum, Leistungsschein E (Monat);;1;MON;386.68
+4500000135;60;Betriebsservice Rechenzentrum, Leistungsschein F (Monat);;1;MON;535.11
+4500000135;70;Betriebsservice Rechenzentrum, Leistungsschein G (Monat);;1;MON;306.05
+4500000135;80;Betriebsservice Rechenzentrum, Leistungsschein H (Monat);;1;MON;306.05
+4500000136;10;Betriebsservice Rechenzentrum, Leistungsschein A (Monat);;1;MON;17.24
+4500000136;20;Betriebsservice Rechenzentrum, Leistungsschein B (Monat);;1;MON;16704.07
+4500000136;30;Betriebsservice Rechenzentrum, Leistungsschein C (Monat);;1;MON;5.21
+4500000136;40;Betriebsservice Rechenzentrum, Leistungsschein D (Monat);;1;MON;282.36
+4500000136;50;Betriebsservice Rechenzentrum, Leistungsschein E (Monat);;1;MON;386.68
+4500000136;60;Betriebsservice Rechenzentrum, Leistungsschein F (Monat);;1;MON;535.11
+4500000136;70;Betriebsservice Rechenzentrum, Leistungsschein G (Monat);;1;MON;306.05
+4500000136;80;Betriebsservice Rechenzentrum, Leistungsschein H (Monat);;1;MON;306.05
+4500000137;10;Betriebsservice Rechenzentrum, Leistungsschein A (Monat);;1;MON;17.24
+4500000137;20;Betriebsservice Rechenzentrum, Leistungsschein B (Monat);;1;MON;16704.07
+4500000137;30;Betriebsservice Rechenzentrum, Leistungsschein C (Monat);;1;MON;5.21
+4500000137;40;Betriebsservice Rechenzentrum, Leistungsschein D (Monat);;1;MON;282.36
+4500000137;50;Betriebsservice Rechenzentrum, Leistungsschein E (Monat);;1;MON;386.68
+4500000137;60;Betriebsservice Rechenzentrum, Leistungsschein F (Monat);;1;MON;535.11
+4500000137;70;Betriebsservice Rechenzentrum, Leistungsschein G (Monat);;1;MON;306.05
+4500000137;80;Betriebsservice Rechenzentrum, Leistungsschein H (Monat);;1;MON;306.05
+4500000138;10;Zentrale Administrationslösung Bereitstellung von Werkzeugen zur Administration/Betreuung;519304;12;XPP;197.89
+4500000139;10;Lizenz Admin-Werkzeug (zentrale Verwaltung), Monatsmiete;;12;XPP;197.89
+4500000139;20;Wartung Admin-Werkzeug, Monatspauschale;;12;XPP;197.89
+4500000140;10;Lizenz Admin-Werkzeug (zentrale Verwaltung), Monatsmiete;;12;XPP;197.89
+4500000140;20;Wartung Admin-Werkzeug, Monatspauschale;;12;XPP;197.89
+4500000141;10;Lizenz Admin-Werkzeug (zentrale Verwaltung), Monatsmiete;;12;XPP;197.89
+4500000141;20;Wartung Admin-Werkzeug, Monatspauschale;;12;XPP;197.89
+4500000142;10;Lizenz Admin-Werkzeug (zentrale Verwaltung), Monatsmiete;;12;XPP;197.89
+4500000142;20;Wartung Admin-Werkzeug, Monatspauschale;;12;XPP;197.89
+4500000143;10;Lizenz Admin-Werkzeug (zentrale Verwaltung), Monatsmiete;;12;XPP;197.89
+4500000143;20;Wartung Admin-Werkzeug, Monatspauschale;;12;XPP;197.89
+4500000144;10;Lizenz Admin-Werkzeug (zentrale Verwaltung), Monatsmiete;;12;XPP;197.89
+4500000144;20;Wartung Admin-Werkzeug, Monatspauschale;;12;XPP;197.89
+4500000145;10;Lizenz Admin-Werkzeug (zentrale Verwaltung), Monatsmiete;;12;XPP;197.89
+4500000145;20;Wartung Admin-Werkzeug, Monatspauschale;;12;XPP;197.89
+4500000146;10;Lizenz Admin-Werkzeug (zentrale Verwaltung), Monatsmiete;;12;XPP;197.89
+4500000146;20;Wartung Admin-Werkzeug, Monatspauschale;;12;XPP;197.89
+4500000147;10;Lizenz Admin-Werkzeug (zentrale Verwaltung), Monatsmiete;;12;XPP;197.89
+4500000147;20;Wartung Admin-Werkzeug, Monatspauschale;;12;XPP;197.89
+4500000148;10;"Paketierung der Anwendung ""Kofax 10.2"" für 180 Geräte";519306;1;XPP;6048
+4500000149;10;Softwarepaketierung Kofax Capture 10.2 (180 Arbeitsplaetze);;1;XPP;6048
+4500000149;20;Softwarepaketierung Adobe Reader (180 Arbeitsplaetze);;1;XPP;1450
+4500000150;10;Softwarepaketierung Kofax Capture 10.2 (180 Arbeitsplaetze);;1;XPP;6048
+4500000150;20;Softwarepaketierung Adobe Reader (180 Arbeitsplaetze);;1;XPP;1450
+4500000151;10;Softwarepaketierung Kofax Capture 10.2 (180 Arbeitsplaetze);;1;XPP;6048
+4500000151;20;Softwarepaketierung Adobe Reader (180 Arbeitsplaetze);;1;XPP;1450
+4500000152;10;Softwarepaketierung Kofax Capture 10.2 (180 Arbeitsplaetze);;1;XPP;6048
+4500000152;20;Softwarepaketierung Adobe Reader (180 Arbeitsplaetze);;1;XPP;1450
+4500000153;10;Softwarepaketierung Kofax Capture 10.2 (180 Arbeitsplaetze);;1;XPP;6048
+4500000153;20;Softwarepaketierung Adobe Reader (180 Arbeitsplaetze);;1;XPP;1450
+4500000154;10;Softwarepaketierung Kofax Capture 10.2 (180 Arbeitsplaetze);;1;XPP;6048
+4500000154;20;Softwarepaketierung Adobe Reader (180 Arbeitsplaetze);;1;XPP;1450
+4500000155;10;Softwarepaketierung Kofax Capture 10.2 (180 Arbeitsplaetze);;1;XPP;6048
+4500000155;20;Softwarepaketierung Adobe Reader (180 Arbeitsplaetze);;1;XPP;1450
+4500000156;10;Softwarepaketierung Kofax Capture 10.2 (180 Arbeitsplaetze);;1;XPP;6048
+4500000156;20;Softwarepaketierung Adobe Reader (180 Arbeitsplaetze);;1;XPP;1450
+4500000157;10;Drehstuhl;AL281982;10;XPP;218
+4500000158;10;Buerodrehstuhl, Bezug blau 10-301;;10;XPP;218
+4500000158;20;Besucherstuhl stapelbar, Bezug blau 10-301;;10;XPP;218
+4500000159;10;Buerodrehstuhl, Bezug blau 10-301;;10;XPP;218
+4500000159;20;Besucherstuhl stapelbar, Bezug blau 10-301;;10;XPP;218
+4500000160;10;Buerodrehstuhl, Bezug blau 10-301;;10;XPP;218
+4500000160;20;Besucherstuhl stapelbar, Bezug blau 10-301;;10;XPP;218
+4500000161;10;Buerodrehstuhl, Bezug blau 10-301;;10;XPP;218
+4500000161;20;Besucherstuhl stapelbar, Bezug blau 10-301;;10;XPP;218
+4500000162;10;Buerodrehstuhl, Bezug blau 10-301;;10;XPP;218
+4500000162;20;Besucherstuhl stapelbar, Bezug blau 10-301;;10;XPP;218
+4500000163;10;Buerodrehstuhl, Bezug blau 10-301;;10;XPP;218
+4500000163;20;Besucherstuhl stapelbar, Bezug blau 10-301;;10;XPP;218
+4500000164;10;Buerodrehstuhl, Bezug blau 10-301;;10;XPP;218
+4500000164;20;Besucherstuhl stapelbar, Bezug blau 10-301;;10;XPP;218
+4500000165;10;Buerodrehstuhl, Bezug blau 10-301;;10;XPP;218
+4500000165;20;Besucherstuhl stapelbar, Bezug blau 10-301;;10;XPP;218
+4500000166;10;Buerodrehstuhl, Bezug blau 10-301;;10;XPP;218
+4500000166;20;Besucherstuhl stapelbar, Bezug blau 10-301;;10;XPP;218
+4500000167;10;Huawei E5573 Mobiler 4G Hotspot sw;CON-1401888;3;XPP;71.42
+4500000167;20;Beschaffungspauschale;51001;1;XPP;10.71
+4500000167;30;Lieferkosten;51010;1;XPP;9.8
+4500000168;10;LTE-Router mobil (Huawei E5573), schwarz;;3;XPP;71.42
+4500000168;20;Bearbeitungsgebuehr Beschaffung;;1;XPP;10.71
+4500000168;30;Fracht;;1;XPP;9.8
+4500000168;40;LTE-Router mobil (Huawei E5576), weiss;;3;XPP;71.42
+4500000169;10;LTE-Router mobil (Huawei E5573), schwarz;;3;XPP;71.42
+4500000169;20;Bearbeitungsgebuehr Beschaffung;;1;XPP;10.71
+4500000169;30;Fracht;;1;XPP;9.8
+4500000169;40;LTE-Router mobil (Huawei E5576), weiss;;3;XPP;71.42
+4500000170;10;LTE-Router mobil (Huawei E5573), schwarz;;3;XPP;71.42
+4500000170;20;Bearbeitungsgebuehr Beschaffung;;1;XPP;10.71
+4500000170;30;Fracht;;1;XPP;9.8
+4500000170;40;LTE-Router mobil (Huawei E5576), weiss;;3;XPP;71.42
+4500000171;10;LTE-Router mobil (Huawei E5573), schwarz;;3;XPP;71.42
+4500000171;20;Bearbeitungsgebuehr Beschaffung;;1;XPP;10.71
+4500000171;30;Fracht;;1;XPP;9.8
+4500000171;40;LTE-Router mobil (Huawei E5576), weiss;;3;XPP;71.42
+4500000172;10;LTE-Router mobil (Huawei E5573), schwarz;;3;XPP;71.42
+4500000172;20;Bearbeitungsgebuehr Beschaffung;;1;XPP;10.71
+4500000172;30;Fracht;;1;XPP;9.8
+4500000172;40;LTE-Router mobil (Huawei E5576), weiss;;3;XPP;71.42
+4500000173;10;LTE-Router mobil (Huawei E5573), schwarz;;3;XPP;71.42
+4500000173;20;Bearbeitungsgebuehr Beschaffung;;1;XPP;10.71
+4500000173;30;Fracht;;1;XPP;9.8
+4500000173;40;LTE-Router mobil (Huawei E5576), weiss;;3;XPP;71.42
+4500000174;10;LTE-Router mobil (Huawei E5573), schwarz;;3;XPP;71.42
+4500000174;20;Bearbeitungsgebuehr Beschaffung;;1;XPP;10.71
+4500000174;30;Fracht;;1;XPP;9.8
+4500000174;40;LTE-Router mobil (Huawei E5576), weiss;;3;XPP;71.42
+4500000175;10;LTE-Router mobil (Huawei E5573), schwarz;;3;XPP;71.42
+4500000175;20;Bearbeitungsgebuehr Beschaffung;;1;XPP;10.71
+4500000175;30;Fracht;;1;XPP;9.8
+4500000175;40;LTE-Router mobil (Huawei E5576), weiss;;3;XPP;71.42
+4500000176;10;LTE-Router mobil (Huawei E5573), schwarz;;3;XPP;71.42
+4500000176;20;Bearbeitungsgebuehr Beschaffung;;1;XPP;10.71
+4500000176;30;Fracht;;1;XPP;9.8
+4500000176;40;LTE-Router mobil (Huawei E5576), weiss;;3;XPP;71.42
+4500000177;10;Keyboard/Maus - weiß;CUF-90541432;1;XPP;12.52
+4500000177;20;MX Master;CUF-90597289;2;XPP;63.45
+4500000177;30;Tastatur Deutsch;CUF-90271291;2;XPP;47.82
+4500000177;40;Beschaffungspauschale;51001;1;XPP;11.75
+4500000177;50;Lieferkosten;51010;1;XPP;9.8
+4500000178;10;Tastatur-Maus-Set kabellos, weiss;;1;XPP;12.52
+4500000178;20;Maus Logitech MX Master;;2;XPP;63.45
+4500000178;30;Tastatur QWERTZ (deutsches Layout);;2;XPP;47.82
+4500000178;40;Bearbeitungsgebuehr Beschaffung;;1;XPP;11.75
+4500000178;50;Fracht;;1;XPP;9.8
+4500000178;60;Tastatur QWERTY (US-Layout);;2;XPP;47.82
+4500000179;10;Tastatur-Maus-Set kabellos, weiss;;1;XPP;12.52
+4500000179;20;Maus Logitech MX Master;;2;XPP;63.45
+4500000179;30;Tastatur QWERTZ (deutsches Layout);;2;XPP;47.82
+4500000179;40;Bearbeitungsgebuehr Beschaffung;;1;XPP;11.75
+4500000179;50;Fracht;;1;XPP;9.8
+4500000179;60;Tastatur QWERTY (US-Layout);;2;XPP;47.82
+4500000180;10;Tastatur-Maus-Set kabellos, weiss;;1;XPP;12.52
+4500000180;20;Maus Logitech MX Master;;2;XPP;63.45
+4500000180;30;Tastatur QWERTZ (deutsches Layout);;2;XPP;47.82
+4500000180;40;Bearbeitungsgebuehr Beschaffung;;1;XPP;11.75
+4500000180;50;Fracht;;1;XPP;9.8
+4500000180;60;Tastatur QWERTY (US-Layout);;2;XPP;47.82
+4500000181;10;Tastatur-Maus-Set kabellos, weiss;;1;XPP;12.52
+4500000181;20;Maus Logitech MX Master;;2;XPP;63.45
+4500000181;30;Tastatur QWERTZ (deutsches Layout);;2;XPP;47.82
+4500000181;40;Bearbeitungsgebuehr Beschaffung;;1;XPP;11.75
+4500000181;50;Fracht;;1;XPP;9.8
+4500000181;60;Tastatur QWERTY (US-Layout);;2;XPP;47.82
+4500000182;10;Tastatur-Maus-Set kabellos, weiss;;1;XPP;12.52
+4500000182;20;Maus Logitech MX Master;;2;XPP;63.45
+4500000182;30;Tastatur QWERTZ (deutsches Layout);;2;XPP;47.82
+4500000182;40;Bearbeitungsgebuehr Beschaffung;;1;XPP;11.75
+4500000182;50;Fracht;;1;XPP;9.8
+4500000182;60;Tastatur QWERTY (US-Layout);;2;XPP;47.82
+4500000183;10;Tastatur-Maus-Set kabellos, weiss;;1;XPP;12.52
+4500000183;20;Maus Logitech MX Master;;2;XPP;63.45
+4500000183;30;Tastatur QWERTZ (deutsches Layout);;2;XPP;47.82
+4500000183;40;Bearbeitungsgebuehr Beschaffung;;1;XPP;11.75
+4500000183;50;Fracht;;1;XPP;9.8
+4500000183;60;Tastatur QWERTY (US-Layout);;2;XPP;47.82
+4500000184;10;Tastatur-Maus-Set kabellos, weiss;;1;XPP;12.52
+4500000184;20;Maus Logitech MX Master;;2;XPP;63.45
+4500000184;30;Tastatur QWERTZ (deutsches Layout);;2;XPP;47.82
+4500000184;40;Bearbeitungsgebuehr Beschaffung;;1;XPP;11.75
+4500000184;50;Fracht;;1;XPP;9.8
+4500000184;60;Tastatur QWERTY (US-Layout);;2;XPP;47.82
+4500000185;10;Tastatur-Maus-Set kabellos, weiss;;1;XPP;12.52
+4500000185;20;Maus Logitech MX Master;;2;XPP;63.45
+4500000185;30;Tastatur QWERTZ (deutsches Layout);;2;XPP;47.82
+4500000185;40;Bearbeitungsgebuehr Beschaffung;;1;XPP;11.75
+4500000185;50;Fracht;;1;XPP;9.8
+4500000185;60;Tastatur QWERTY (US-Layout);;2;XPP;47.82
+4500000186;10;Tastatur-Maus-Set kabellos, weiss;;1;XPP;12.52
+4500000186;20;Maus Logitech MX Master;;2;XPP;63.45
+4500000186;30;Tastatur QWERTZ (deutsches Layout);;2;XPP;47.82
+4500000186;40;Bearbeitungsgebuehr Beschaffung;;1;XPP;11.75
+4500000186;50;Fracht;;1;XPP;9.8
+4500000186;60;Tastatur QWERTY (US-Layout);;2;XPP;47.82
+4500000187;10;Aussetzen der Kanten Neorokokosofa laut N2;;1;XPP;400
+4500000187;20;Aussetzen der Kanten am Sofa um 1780 laut N2;;1;XPP;240
+4500000187;30;Analyse Pigment;;1;XPP;120
+4500000187;40;Querschliff;;1;XPP;70
+4500000187;50;Furnierniederlegung 50 %;;1;XPP;140
+4500000187;60;Transport 25 %;;1;XPP;400
+4500000187;70;Sofa um 1780 Reinigung der Oberfläche;;1;XPP;280
+4500000187;80;Konstruktive Ertüchtigung, Ergänzung eines Beines;;1;XPP;480
+4500000187;90;Abnahme der rotbraunen Fassung 50 %;;1;XPP;1600
+4500000187;100;Neorokokosofo konstruktive Ertüchtigung;;1;XPP;400
+4500000187;110;Reinigung, Fassungssicherung 50 %;;1;XPP;1200
+4500000188;10;Kanten Neorokokosofa aussetzen (Pos. N2);;1;XPP;400
+4500000188;20;Kanten Sofa um 1780 aussetzen (Pos. N2);;1;XPP;240
+4500000188;30;Pigmentanalyse;;1;XPP;120
+4500000188;40;Querschliff Probe;;1;XPP;70
+4500000188;50;Furnier niederlegen, Anteil 50 %;;1;XPP;140
+4500000188;60;Transport Werkstatt, Anteil 25 %;;1;XPP;400
+4500000188;70;Sofa um 1780: Oberflaechenreinigung;;1;XPP;280
+4500000188;80;Sofa um 1780: Bein ergaenzen, konstruktive Sicherung;;1;XPP;480
+4500000188;90;Sofa um 1780: rotbraune Fassung abnehmen, Anteil 50 %;;1;XPP;1600
+4500000188;100;Neorokokosofa: konstruktive Sicherung;;1;XPP;400
+4500000188;110;Neorokokosofa: Reinigung und Fassungssicherung, Anteil 50 %;;1;XPP;1200
+4500000188;120;Neorokokosofa: Polsterung erneuern;;1;XPP;400
+4500000189;10;Kanten Neorokokosofa aussetzen (Pos. N2);;1;XPP;400
+4500000189;20;Kanten Sofa um 1780 aussetzen (Pos. N2);;1;XPP;240
+4500000189;30;Pigmentanalyse;;1;XPP;120
+4500000189;40;Querschliff Probe;;1;XPP;70
+4500000189;50;Furnier niederlegen, Anteil 50 %;;1;XPP;140
+4500000189;60;Transport Werkstatt, Anteil 25 %;;1;XPP;400
+4500000189;70;Sofa um 1780: Oberflaechenreinigung;;1;XPP;280
+4500000189;80;Sofa um 1780: Bein ergaenzen, konstruktive Sicherung;;1;XPP;480
+4500000189;90;Sofa um 1780: rotbraune Fassung abnehmen, Anteil 50 %;;1;XPP;1600
+4500000189;100;Neorokokosofa: konstruktive Sicherung;;1;XPP;400
+4500000189;110;Neorokokosofa: Reinigung und Fassungssicherung, Anteil 50 %;;1;XPP;1200
+4500000189;120;Neorokokosofa: Polsterung erneuern;;1;XPP;400
+4500000190;10;Kanten Neorokokosofa aussetzen (Pos. N2);;1;XPP;400
+4500000190;20;Kanten Sofa um 1780 aussetzen (Pos. N2);;1;XPP;240
+4500000190;30;Pigmentanalyse;;1;XPP;120
+4500000190;40;Querschliff Probe;;1;XPP;70
+4500000190;50;Furnier niederlegen, Anteil 50 %;;1;XPP;140
+4500000190;60;Transport Werkstatt, Anteil 25 %;;1;XPP;400
+4500000190;70;Sofa um 1780: Oberflaechenreinigung;;1;XPP;280
+4500000190;80;Sofa um 1780: Bein ergaenzen, konstruktive Sicherung;;1;XPP;480
+4500000190;90;Sofa um 1780: rotbraune Fassung abnehmen, Anteil 50 %;;1;XPP;1600
+4500000190;100;Neorokokosofa: konstruktive Sicherung;;1;XPP;400
+4500000190;110;Neorokokosofa: Reinigung und Fassungssicherung, Anteil 50 %;;1;XPP;1200
+4500000190;120;Neorokokosofa: Polsterung erneuern;;1;XPP;400
+4500000191;10;Kanten Neorokokosofa aussetzen (Pos. N2);;1;XPP;400
+4500000191;20;Kanten Sofa um 1780 aussetzen (Pos. N2);;1;XPP;240
+4500000191;30;Pigmentanalyse;;1;XPP;120
+4500000191;40;Querschliff Probe;;1;XPP;70
+4500000191;50;Furnier niederlegen, Anteil 50 %;;1;XPP;140
+4500000191;60;Transport Werkstatt, Anteil 25 %;;1;XPP;400
+4500000191;70;Sofa um 1780: Oberflaechenreinigung;;1;XPP;280
+4500000191;80;Sofa um 1780: Bein ergaenzen, konstruktive Sicherung;;1;XPP;480
+4500000191;90;Sofa um 1780: rotbraune Fassung abnehmen, Anteil 50 %;;1;XPP;1600
+4500000191;100;Neorokokosofa: konstruktive Sicherung;;1;XPP;400
+4500000191;110;Neorokokosofa: Reinigung und Fassungssicherung, Anteil 50 %;;1;XPP;1200
+4500000191;120;Neorokokosofa: Polsterung erneuern;;1;XPP;400
+4500000192;10;Kanten Neorokokosofa aussetzen (Pos. N2);;1;XPP;400
+4500000192;20;Kanten Sofa um 1780 aussetzen (Pos. N2);;1;XPP;240
+4500000192;30;Pigmentanalyse;;1;XPP;120
+4500000192;40;Querschliff Probe;;1;XPP;70
+4500000192;50;Furnier niederlegen, Anteil 50 %;;1;XPP;140
+4500000192;60;Transport Werkstatt, Anteil 25 %;;1;XPP;400
+4500000192;70;Sofa um 1780: Oberflaechenreinigung;;1;XPP;280
+4500000192;80;Sofa um 1780: Bein ergaenzen, konstruktive Sicherung;;1;XPP;480
+4500000192;90;Sofa um 1780: rotbraune Fassung abnehmen, Anteil 50 %;;1;XPP;1600
+4500000192;100;Neorokokosofa: konstruktive Sicherung;;1;XPP;400
+4500000192;110;Neorokokosofa: Reinigung und Fassungssicherung, Anteil 50 %;;1;XPP;1200
+4500000192;120;Neorokokosofa: Polsterung erneuern;;1;XPP;400
+4500000193;10;Kanten Neorokokosofa aussetzen (Pos. N2);;1;XPP;400
+4500000193;20;Kanten Sofa um 1780 aussetzen (Pos. N2);;1;XPP;240
+4500000193;30;Pigmentanalyse;;1;XPP;120
+4500000193;40;Querschliff Probe;;1;XPP;70
+4500000193;50;Furnier niederlegen, Anteil 50 %;;1;XPP;140
+4500000193;60;Transport Werkstatt, Anteil 25 %;;1;XPP;400
+4500000193;70;Sofa um 1780: Oberflaechenreinigung;;1;XPP;280
+4500000193;80;Sofa um 1780: Bein ergaenzen, konstruktive Sicherung;;1;XPP;480
+4500000193;90;Sofa um 1780: rotbraune Fassung abnehmen, Anteil 50 %;;1;XPP;1600
+4500000193;100;Neorokokosofa: konstruktive Sicherung;;1;XPP;400
+4500000193;110;Neorokokosofa: Reinigung und Fassungssicherung, Anteil 50 %;;1;XPP;1200
+4500000193;120;Neorokokosofa: Polsterung erneuern;;1;XPP;400
+4500000194;10;Kanten Neorokokosofa aussetzen (Pos. N2);;1;XPP;400
+4500000194;20;Kanten Sofa um 1780 aussetzen (Pos. N2);;1;XPP;240
+4500000194;30;Pigmentanalyse;;1;XPP;120
+4500000194;40;Querschliff Probe;;1;XPP;70
+4500000194;50;Furnier niederlegen, Anteil 50 %;;1;XPP;140
+4500000194;60;Transport Werkstatt, Anteil 25 %;;1;XPP;400
+4500000194;70;Sofa um 1780: Oberflaechenreinigung;;1;XPP;280
+4500000194;80;Sofa um 1780: Bein ergaenzen, konstruktive Sicherung;;1;XPP;480
+4500000194;90;Sofa um 1780: rotbraune Fassung abnehmen, Anteil 50 %;;1;XPP;1600
+4500000194;100;Neorokokosofa: konstruktive Sicherung;;1;XPP;400
+4500000194;110;Neorokokosofa: Reinigung und Fassungssicherung, Anteil 50 %;;1;XPP;1200
+4500000194;120;Neorokokosofa: Polsterung erneuern;;1;XPP;400
+4500000195;10;Kanten Neorokokosofa aussetzen (Pos. N2);;1;XPP;400
+4500000195;20;Kanten Sofa um 1780 aussetzen (Pos. N2);;1;XPP;240
+4500000195;30;Pigmentanalyse;;1;XPP;120
+4500000195;40;Querschliff Probe;;1;XPP;70
+4500000195;50;Furnier niederlegen, Anteil 50 %;;1;XPP;140
+4500000195;60;Transport Werkstatt, Anteil 25 %;;1;XPP;400
+4500000195;70;Sofa um 1780: Oberflaechenreinigung;;1;XPP;280
+4500000195;80;Sofa um 1780: Bein ergaenzen, konstruktive Sicherung;;1;XPP;480
+4500000195;90;Sofa um 1780: rotbraune Fassung abnehmen, Anteil 50 %;;1;XPP;1600
+4500000195;100;Neorokokosofa: konstruktive Sicherung;;1;XPP;400
+4500000195;110;Neorokokosofa: Reinigung und Fassungssicherung, Anteil 50 %;;1;XPP;1200
+4500000195;120;Neorokokosofa: Polsterung erneuern;;1;XPP;400

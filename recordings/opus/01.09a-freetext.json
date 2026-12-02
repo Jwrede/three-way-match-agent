@@ -1,0 +1,22 @@
+{
+ "case": "01.09a-freetext",
+ "cost_usd": 0.0114482,
+ "duration_ms": 2270,
+ "effort": null,
+ "key": "5aac63ee23842560",
+ "model": "opus",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "0010",
+    "reason": "Packaging of Kofax 10.2 for 180 devices matches item 10, Kofax Capture 10.2 software packaging for 180 workstations. The unit, price and quantity also match, and the item has not been invoiced yet."
+   }
+  ]
+ },
+ "prompt": "Supplier: Systemhaus Brandt Paketierung GmbH\nInvoice RE-0601-2026, purchase order 4500000149\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"0010\",\n  \"description\": \"Paketierung der Anwendung \\\"Kofax 10.2\\\" für 180 Geräte\",\n  \"seller_item_id\": \"519306\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"6048\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Softwarepaketierung Kofax Capture 10.2 (180 Arbeitsplaetze)\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"6048\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Softwarepaketierung Adobe Reader (180 Arbeitsplaetze)\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"1450\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-opus-5-5"
+ ]
+}

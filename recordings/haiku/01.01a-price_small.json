@@ -1,0 +1,28 @@
+{
+ "case": "01.01a-price_small",
+ "cost_usd": 0.00063821,
+ "duration_ms": 4822,
+ "effort": null,
+ "key": "44bc91e24dd28cbf",
+ "model": "haiku",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "low",
+    "item_no": 10,
+    "line_id": "Zeitschrift [...]",
+    "reason": "Invoice bills a Zeitschrift subscription (seller item 246), which fits the order's Abo Fachzeitschrift Verwaltung, Jahresbezug Inland (item 10). The invoice description is truncated and the price differs (293.12 vs 288.79). Price is only a hint, so the match rests on the product type alone. Not item 30, which is a Sonderheft Abo-Beilage and not the subscription itself."
+   },
+   {
+    "confidence": "high",
+    "item_no": 20,
+    "line_id": "Porto + Versandkosten",
+    "reason": "Postage and shipping costs match order item 20, Versandpauschale Abo, at the same price of 26.07. Item 30 has the same price but is a Sonderheft, not a shipping charge, so the description decides the match."
+   }
+  ]
+ },
+ "prompt": "Supplier: Fachverlag Kappel KG\nInvoice RE-0104-2026, purchase order 4500000104\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"Zeitschrift [...]\",\n  \"description\": \"Zeitschrift [...]\",\n  \"seller_item_id\": \"246\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"293.12\"\n },\n {\n  \"line_id\": \"Porto + Versandkosten\",\n  \"description\": \"Porto + Versandkosten\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"26.07\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Abo Fachzeitschrift Verwaltung, Jahresbezug Inland\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"288.79\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Versandpauschale Abo\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"26.07\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 30,\n  \"description\": \"Sonderheft Vergaberecht (Abo-Beilage)\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"26.07\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ]
+}

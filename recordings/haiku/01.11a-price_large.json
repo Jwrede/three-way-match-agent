@@ -1,0 +1,34 @@
+{
+ "case": "01.11a-price_large",
+ "cost_usd": 0.00057821,
+ "duration_ms": 3979,
+ "effort": null,
+ "key": "595645904d3f8dea",
+ "model": "haiku",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "0010",
+    "reason": "Huawei E5573 mobile 4G hotspot in black (\"sw\" = schwarz) matches order item 10 (LTE-Router mobil Huawei E5573, schwarz). Item 40 is the E5576 in white, a different model and colour. The invoice unit price (75.71) differs from the order price (71.42), which is a price hint only and does not change the match."
+   },
+   {
+    "confidence": "high",
+    "item_no": 20,
+    "line_id": "0020",
+    "reason": "\"Beschaffungspauschale\" (procurement fee) corresponds to order item 20, \"Bearbeitungsgebuehr Beschaffung\" (procurement handling fee). Same charge, same quantity of 1. Price matches at 10.71."
+   },
+   {
+    "confidence": "high",
+    "item_no": 30,
+    "line_id": "0030",
+    "reason": "\"Lieferkosten\" (delivery costs) corresponds to order item 30, \"Fracht\" (freight). Same charge, same quantity of 1. Price matches at 9.80."
+   }
+  ]
+ },
+ "prompt": "Supplier: IT-Handel Conrad Nord GmbH\nInvoice RE-0805-2026, purchase order 4500000172\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"0010\",\n  \"description\": \"Huawei E5573 Mobiler 4G Hotspot sw\",\n  \"seller_item_id\": \"CON-1401888\",\n  \"quantity\": \"3\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"75.71\"\n },\n {\n  \"line_id\": \"0020\",\n  \"description\": \"Beschaffungspauschale\",\n  \"seller_item_id\": \"51001\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"10.71\"\n },\n {\n  \"line_id\": \"0030\",\n  \"description\": \"Lieferkosten\",\n  \"seller_item_id\": \"51010\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"9.8\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"LTE-Router mobil (Huawei E5573), schwarz\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"71.42\",\n  \"ordered\": \"3\",\n  \"received\": \"3\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Bearbeitungsgebuehr Beschaffung\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"10.71\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 30,\n  \"description\": \"Fracht\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"9.8\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 40,\n  \"description\": \"LTE-Router mobil (Huawei E5576), weiss\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"71.42\",\n  \"ordered\": \"3\",\n  \"received\": \"3\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ]
+}

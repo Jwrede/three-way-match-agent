@@ -1,0 +1,34 @@
+{
+ "case": "01.11a-prior_invoice",
+ "cost_usd": 0.0096381,
+ "duration_ms": 3965,
+ "effort": null,
+ "key": "c8109de8f955e283",
+ "model": "sonnet",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "0010",
+    "reason": "Huawei E5573 black matches item 10 (E5573, schwarz). Item 40 is a different model and colour. Item 10 was already fully invoiced, which may mean a duplicate billing. That is a quantity issue, not a matching issue."
+   },
+   {
+    "confidence": "high",
+    "item_no": 20,
+    "line_id": "0020",
+    "reason": "Beschaffungspauschale is the procurement fee, which matches item 20 (Bearbeitungsgebuehr Beschaffung). The price is the same."
+   },
+   {
+    "confidence": "high",
+    "item_no": 30,
+    "line_id": "0030",
+    "reason": "Lieferkosten (delivery costs) matches item 30 (Fracht, freight). The fee is on the order and the price is the same."
+   }
+  ]
+ },
+ "prompt": "Supplier: IT-Handel Conrad Nord GmbH\nInvoice RE-0807-2026, purchase order 4500000174\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"0010\",\n  \"description\": \"Huawei E5573 Mobiler 4G Hotspot sw\",\n  \"seller_item_id\": \"CON-1401888\",\n  \"quantity\": \"3\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"71.42\"\n },\n {\n  \"line_id\": \"0020\",\n  \"description\": \"Beschaffungspauschale\",\n  \"seller_item_id\": \"51001\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"10.71\"\n },\n {\n  \"line_id\": \"0030\",\n  \"description\": \"Lieferkosten\",\n  \"seller_item_id\": \"51010\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"9.8\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"LTE-Router mobil (Huawei E5573), schwarz\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"71.42\",\n  \"ordered\": \"3\",\n  \"received\": \"3\",\n  \"invoiced_before\": \"3\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Bearbeitungsgebuehr Beschaffung\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"10.71\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 30,\n  \"description\": \"Fracht\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"9.8\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 40,\n  \"description\": \"LTE-Router mobil (Huawei E5576), weiss\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"71.42\",\n  \"ordered\": \"3\",\n  \"received\": \"3\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ]
+}

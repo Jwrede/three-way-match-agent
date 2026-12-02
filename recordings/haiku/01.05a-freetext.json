@@ -1,0 +1,40 @@
+{
+ "case": "01.05a-freetext",
+ "cost_usd": 0.00052331,
+ "duration_ms": 2956,
+ "effort": null,
+ "key": "4db482a4c6eefaab",
+ "model": "haiku",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "Seminar: […]",
+    "reason": "Seminar billed as 5 DAY at 1340, matching order item 10 (Inhouse-Schulung Projektmanagement, Trainertage): same unit, price and quantity."
+   },
+   {
+    "confidence": "high",
+    "item_no": 20,
+    "line_id": "Raumkosten Schulungsort",
+    "reason": "Room costs for 5 DAY at 300 match order item 20 (Seminarraum inkl. Technik, je Tag)."
+   },
+   {
+    "confidence": "high",
+    "item_no": 30,
+    "line_id": "Reisekostenpauschale",
+    "reason": "Travel lump sum 5 XPP at 90 matches order item 30 (Reisekosten Trainer pauschal)."
+   },
+   {
+    "confidence": "high",
+    "item_no": 40,
+    "line_id": "Seminarunterlagen",
+    "reason": "Seminar materials 11 XPP at 20 match order item 40 (Teilnehmerunterlagen gedruckt). Item 50 is a certification exam, which is a different service, so it is not chosen."
+   }
+  ]
+ },
+ "prompt": "Supplier: Akademie Rennert GmbH\nInvoice RE-0301-2026, purchase order 4500000120\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"Seminar: […]\",\n  \"description\": \"Seminar\",\n  \"seller_item_id\": null,\n  \"quantity\": \"5\",\n  \"unit\": \"DAY\",\n  \"net_price\": \"1340\"\n },\n {\n  \"line_id\": \"Raumkosten Schulungsort\",\n  \"description\": \"Raumkosten\",\n  \"seller_item_id\": null,\n  \"quantity\": \"5\",\n  \"unit\": \"DAY\",\n  \"net_price\": \"300\"\n },\n {\n  \"line_id\": \"Reisekostenpauschale\",\n  \"description\": \"Reisekostenpauschale\",\n  \"seller_item_id\": null,\n  \"quantity\": \"5\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"90\"\n },\n {\n  \"line_id\": \"Seminarunterlagen\",\n  \"description\": \"Seminarunterlagen\",\n  \"seller_item_id\": null,\n  \"quantity\": \"11\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"20\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Inhouse-Schulung Projektmanagement (Trainertage)\",\n  \"unit\": \"DAY\",\n  \"net_price\": \"1340\",\n  \"ordered\": \"5\",\n  \"received\": \"5\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Seminarraum inkl. Technik, je Tag\",\n  \"unit\": \"DAY\",\n  \"net_price\": \"300\",\n  \"ordered\": \"5\",\n  \"received\": \"5\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 30,\n  \"description\": \"Reisekosten Trainer pauschal\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"90\",\n  \"ordered\": \"5\",\n  \"received\": \"5\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 40,\n  \"description\": \"Teilnehmerunterlagen gedruckt\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"20\",\n  \"ordered\": \"11\",\n  \"received\": \"11\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 50,\n  \"description\": \"Zertifikatspruefung je Teilnehmer\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"20\",\n  \"ordered\": \"11\",\n  \"received\": \"11\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ]
+}

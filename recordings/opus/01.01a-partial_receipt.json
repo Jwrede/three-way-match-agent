@@ -1,0 +1,28 @@
+{
+ "case": "01.01a-partial_receipt",
+ "cost_usd": 0.02862,
+ "duration_ms": 6303,
+ "effort": null,
+ "key": "aa460b7da79cf095",
+ "model": "opus",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "low",
+    "item_no": 10,
+    "line_id": "Zeitschrift [...]",
+    "reason": "The line bills a journal ('Zeitschrift'), and item 10 is the only journal subscription on the order. The price also matches item 10. The description is cut off, so the variant (annual subscription, domestic) can't be confirmed, and it can't be fully ruled out that this is the special issue."
+   },
+   {
+    "confidence": "high",
+    "item_no": 20,
+    "line_id": "Porto + Versandkosten",
+    "reason": "Postage and shipping costs match item 20, 'Versandpauschale Abo' (shipping flat fee for the subscription), which is on the order. It is not item 30: that is a special issue, even though it has the same price."
+   }
+  ]
+ },
+ "prompt": "Supplier: Fachverlag Kappel KG\nInvoice RE-0103-2026, purchase order 4500000103\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"Zeitschrift [...]\",\n  \"description\": \"Zeitschrift [...]\",\n  \"seller_item_id\": \"246\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"288.79\"\n },\n {\n  \"line_id\": \"Porto + Versandkosten\",\n  \"description\": \"Porto + Versandkosten\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"26.07\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Abo Fachzeitschrift Verwaltung, Jahresbezug Inland\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"288.79\",\n  \"ordered\": \"1\",\n  \"received\": \"0\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Versandpauschale Abo\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"26.07\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 30,\n  \"description\": \"Sonderheft Vergaberecht (Abo-Beilage)\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"26.07\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-opus-5-5"
+ ]
+}

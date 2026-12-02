@@ -1,0 +1,22 @@
+{
+ "case": "01.08a-prior_invoice",
+ "cost_usd": 0.0007637100000000001,
+ "duration_ms": 6145,
+ "effort": null,
+ "key": "e5aa16d9007fc58c",
+ "model": "haiku",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "low",
+    "item_no": 10,
+    "line_id": "0020",
+    "reason": "The line describes provision of a central administration tool (\"Bereitstellung von Werkzeugen\", \"Zentrale Administrationslösung\"), which matches order item 10 (license for the admin tool, central administration, monthly rent). It does not mention maintenance or Wartung, so it does not clearly match item 20. Item 10 is already fully invoiced (12 of 12), so this line may be a duplicate or belong to item 20. Confirm with the supplier or the purchase order before posting."
+   }
+  ]
+ },
+ "prompt": "Supplier: Systemhaus Brandt GmbH\nInvoice RE-0507-2026, purchase order 4500000145\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"0020\",\n  \"description\": \"Zentrale Administrationslösung Bereitstellung von Werkzeugen zur Administration/Betreuung\",\n  \"seller_item_id\": \"519304\",\n  \"quantity\": \"12\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"197.89\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Lizenz Admin-Werkzeug (zentrale Verwaltung), Monatsmiete\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"197.89\",\n  \"ordered\": \"12\",\n  \"received\": \"12\",\n  \"invoiced_before\": \"12\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Wartung Admin-Werkzeug, Monatspauschale\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"197.89\",\n  \"ordered\": \"12\",\n  \"received\": \"12\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ]
+}

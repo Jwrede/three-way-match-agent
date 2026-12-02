@@ -1,0 +1,28 @@
+{
+ "case": "01.03a-bank_changed",
+ "cost_usd": 0.0007997100000000001,
+ "duration_ms": 6288,
+ "effort": null,
+ "key": "0d16e862f5dfbc9b",
+ "model": "haiku",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "558490000",
+    "reason": "Deutsches Verwaltungsblatt is the DVBl title. Item 10 is the only DVBl item on the order, and the unit price (152.34) matches. The invoice line does not state the Hefte 13-24/2016 period, so that is unverified."
+   },
+   {
+    "confidence": "low",
+    "item_no": 20,
+    "line_id": "Versandkosten",
+    "reason": "The order has a postage item, 'Porto Zeitschriftenabo' (item 20), at the same price of 17.94. Item 20 is the only postage item on the order, so it is the closest match. The invoice line says 'Versandkosten' and carries no seller item ID, so this should be confirmed."
+   }
+  ]
+ },
+ "prompt": "Supplier: Verlag Hollmann GmbH\nInvoice RE-0209-2026, purchase order 4500000118\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"558490000\",\n  \"description\": \"Deutsches Verwaltungsblatt\",\n  \"seller_item_id\": \"55849000\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"152.34\"\n },\n {\n  \"line_id\": \"Versandkosten\",\n  \"description\": \"Versandkosten\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"17.94\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"DVBl Deutsches Verwaltungsblatt, Hefte 13-24/2016\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"152.34\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Porto Zeitschriftenabo\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"17.94\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 30,\n  \"description\": \"NVwZ Neue Zeitschrift fuer Verwaltungsrecht, Hefte 13-24/2016\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"152.34\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ]
+}

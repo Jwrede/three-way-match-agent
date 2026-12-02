@@ -1,0 +1,22 @@
+{
+ "case": "01.08a-bank_changed",
+ "cost_usd": 0.0156442,
+ "duration_ms": 3882,
+ "effort": null,
+ "key": "88bfb7a8704aa59f",
+ "model": "opus",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "low",
+    "item_no": 10,
+    "line_id": "0020",
+    "reason": "'Zentrale Administrationslösung – Bereitstellung von Werkzeugen' (central admin solution, providing the tools) reads most like the monthly licence rental for the central admin tool. But 'Betreuung' (support) could also point to item 20, the maintenance flat fee. Both items have the same price and quantity (12 × 197.89), so the amounts can't decide it. Please check with the supplier."
+   }
+  ]
+ },
+ "prompt": "Supplier: Systemhaus Brandt GmbH\nInvoice RE-0509-2026, purchase order 4500000147\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"0020\",\n  \"description\": \"Zentrale Administrationslösung Bereitstellung von Werkzeugen zur Administration/Betreuung\",\n  \"seller_item_id\": \"519304\",\n  \"quantity\": \"12\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"197.89\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Lizenz Admin-Werkzeug (zentrale Verwaltung), Monatsmiete\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"197.89\",\n  \"ordered\": \"12\",\n  \"received\": \"12\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Wartung Admin-Werkzeug, Monatspauschale\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"197.89\",\n  \"ordered\": \"12\",\n  \"received\": \"12\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-opus-5-5"
+ ]
+}

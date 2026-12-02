@@ -1,0 +1,22 @@
+{
+ "case": "01.08a-partial_receipt",
+ "cost_usd": 0.0087421,
+ "duration_ms": 6024,
+ "effort": null,
+ "key": "0e3ff7eab55d6be1",
+ "model": "sonnet",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "low",
+    "item_no": 10,
+    "line_id": "0020",
+    "reason": "The line bills the provision of a central administration solution (tools), which matches the monthly license rental for the central admin tool (item 10). Item 20 is maintenance, which is a different service. The text mentions 'Betreuung' (support), so this is not fully clear. Only 11 of 12 units are received on item 10, which is a quantity issue and not a matching issue."
+   }
+  ]
+ },
+ "prompt": "Supplier: Systemhaus Brandt GmbH\nInvoice RE-0503-2026, purchase order 4500000141\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"0020\",\n  \"description\": \"Zentrale Administrationslösung Bereitstellung von Werkzeugen zur Administration/Betreuung\",\n  \"seller_item_id\": \"519304\",\n  \"quantity\": \"12\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"197.89\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Lizenz Admin-Werkzeug (zentrale Verwaltung), Monatsmiete\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"197.89\",\n  \"ordered\": \"12\",\n  \"received\": \"11\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Wartung Admin-Werkzeug, Monatspauschale\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"197.89\",\n  \"ordered\": \"12\",\n  \"received\": \"12\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ]
+}

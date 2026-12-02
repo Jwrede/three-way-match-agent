@@ -1,0 +1,28 @@
+{
+ "case": "01.03a-price_large",
+ "cost_usd": 0.0238402,
+ "duration_ms": 7316,
+ "effort": null,
+ "key": "25ddee4957fef44f",
+ "model": "opus",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "558490000",
+    "reason": "Billed product 'Deutsches Verwaltungsblatt' is the DVBl subscription in item 10; item 30 is a different journal (NVwZ). Note price deviation 161.48 vs ordered 152.34."
+   },
+   {
+    "confidence": "high",
+    "item_no": 20,
+    "line_id": "Versandkosten",
+    "reason": "Shipping costs correspond to ordered item 20 'Porto Zeitschriftenabo' (postage for the subscription); identical price 17.94."
+   }
+  ]
+ },
+ "prompt": "Supplier: Verlag Hollmann GmbH\nInvoice RE-0205-2026, purchase order 4500000114\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"558490000\",\n  \"description\": \"Deutsches Verwaltungsblatt\",\n  \"seller_item_id\": \"55849000\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"161.48\"\n },\n {\n  \"line_id\": \"Versandkosten\",\n  \"description\": \"Versandkosten\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"17.94\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"DVBl Deutsches Verwaltungsblatt, Hefte 13-24/2016\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"152.34\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Porto Zeitschriftenabo\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"17.94\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 30,\n  \"description\": \"NVwZ Neue Zeitschrift fuer Verwaltungsrecht, Hefte 13-24/2016\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"152.34\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-opus-5-5"
+ ]
+}

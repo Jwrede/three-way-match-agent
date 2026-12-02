@@ -1,0 +1,40 @@
+{
+ "case": "01.05a-bank_changed",
+ "cost_usd": 0.0313722,
+ "duration_ms": 8729,
+ "effort": null,
+ "key": "641289145b1a10ac",
+ "model": "opus",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "Seminar: […]",
+    "reason": "Seminar billed in days matches the in-house training trainer days; only training item on the order."
+   },
+   {
+    "confidence": "high",
+    "item_no": 20,
+    "line_id": "Raumkosten Schulungsort",
+    "reason": "Room costs for training venue per day = seminar room incl. technology per day."
+   },
+   {
+    "confidence": "high",
+    "item_no": 30,
+    "line_id": "Reisekostenpauschale",
+    "reason": "Travel cost flat rate = trainer travel costs flat rate."
+   },
+   {
+    "confidence": "high",
+    "item_no": 40,
+    "line_id": "Seminarunterlagen",
+    "reason": "Seminar materials = printed participant materials; not the certificate exam (item 50) despite identical price/quantity."
+   }
+  ]
+ },
+ "prompt": "Supplier: Akademie Rennert GmbH\nInvoice RE-0309-2026, purchase order 4500000128\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"Seminar: […]\",\n  \"description\": \"Seminar\",\n  \"seller_item_id\": null,\n  \"quantity\": \"5\",\n  \"unit\": \"DAY\",\n  \"net_price\": \"1340\"\n },\n {\n  \"line_id\": \"Raumkosten Schulungsort\",\n  \"description\": \"Raumkosten\",\n  \"seller_item_id\": null,\n  \"quantity\": \"5\",\n  \"unit\": \"DAY\",\n  \"net_price\": \"300\"\n },\n {\n  \"line_id\": \"Reisekostenpauschale\",\n  \"description\": \"Reisekostenpauschale\",\n  \"seller_item_id\": null,\n  \"quantity\": \"5\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"90\"\n },\n {\n  \"line_id\": \"Seminarunterlagen\",\n  \"description\": \"Seminarunterlagen\",\n  \"seller_item_id\": null,\n  \"quantity\": \"11\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"20\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Inhouse-Schulung Projektmanagement (Trainertage)\",\n  \"unit\": \"DAY\",\n  \"net_price\": \"1340\",\n  \"ordered\": \"5\",\n  \"received\": \"5\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Seminarraum inkl. Technik, je Tag\",\n  \"unit\": \"DAY\",\n  \"net_price\": \"300\",\n  \"ordered\": \"5\",\n  \"received\": \"5\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 30,\n  \"description\": \"Reisekosten Trainer pauschal\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"90\",\n  \"ordered\": \"5\",\n  \"received\": \"5\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 40,\n  \"description\": \"Teilnehmerunterlagen gedruckt\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"20\",\n  \"ordered\": \"11\",\n  \"received\": \"11\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 50,\n  \"description\": \"Zertifikatspruefung je Teilnehmer\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"20\",\n  \"ordered\": \"11\",\n  \"received\": \"11\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-opus-5-5"
+ ]
+}

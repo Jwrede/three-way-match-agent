@@ -1,0 +1,22 @@
+{
+ "case": "01.10a-price_small",
+ "cost_usd": 0.0055621,
+ "duration_ms": 1772,
+ "effort": null,
+ "key": "95920e936a428b10",
+ "model": "sonnet",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "1",
+    "reason": "Drehstuhl corresponds to Buerodrehstuhl (item 10); item 20 is a Besucherstuhl (visitor chair), a different product. Quantity 10 matches; the price differs slightly but price is only a hint."
+   }
+  ]
+ },
+ "prompt": "Supplier: Bueromoebel Albers GmbH\nInvoice RE-0704-2026, purchase order 4500000161\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"1\",\n  \"description\": \"Drehstuhl\",\n  \"seller_item_id\": \"AL281982\",\n  \"quantity\": \"10\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"221.27\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Buerodrehstuhl, Bezug blau 10-301\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"218\",\n  \"ordered\": \"10\",\n  \"received\": \"10\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Besucherstuhl stapelbar, Bezug blau 10-301\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"218\",\n  \"ordered\": \"10\",\n  \"received\": \"10\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ]
+}

@@ -1,0 +1,22 @@
+{
+ "case": "01.10a-price_small",
+ "cost_usd": 0.00047161,
+ "duration_ms": 3431,
+ "effort": null,
+ "key": "122196e484f4e285",
+ "model": "haiku",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "1",
+    "reason": "\"Drehstuhl\" (swivel chair) matches order item 10, \"Buerodrehstuhl\" (office swivel chair). Item 20 is a stackable visitor chair, which is a different product. Quantity (10 XPP) matches the order. The invoice price (221.27) differs from the order price (218), but price is only a hint and does not change the match. The invoice does not state the upholstery colour, so the blue 10-301 variant is assumed from the order."
+   }
+  ]
+ },
+ "prompt": "Supplier: Bueromoebel Albers GmbH\nInvoice RE-0704-2026, purchase order 4500000161\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"1\",\n  \"description\": \"Drehstuhl\",\n  \"seller_item_id\": \"AL281982\",\n  \"quantity\": \"10\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"221.27\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Buerodrehstuhl, Bezug blau 10-301\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"218\",\n  \"ordered\": \"10\",\n  \"received\": \"10\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Besucherstuhl stapelbar, Bezug blau 10-301\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"218\",\n  \"ordered\": \"10\",\n  \"received\": \"10\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ]
+}

@@ -1,0 +1,88 @@
+{
+ "case": "01.13a-extra_line",
+ "cost_usd": 0.0018629099999999997,
+ "duration_ms": 11371,
+ "effort": null,
+ "key": "428baadc0f8520c3",
+ "model": "haiku",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "7",
+    "reason": "Kanten Neorokokosofa aussetzen (laut N2) matches order item 10 exactly; price 400 also matches."
+   },
+   {
+    "confidence": "high",
+    "item_no": 20,
+    "line_id": "8",
+    "reason": "Kanten am Sofa um 1780 aussetzen (laut N2) matches order item 20; price 240 also matches."
+   },
+   {
+    "confidence": "high",
+    "item_no": 30,
+    "line_id": "9",
+    "reason": "Analyse Pigment is the pigment analysis in order item 30."
+   },
+   {
+    "confidence": "high",
+    "item_no": 40,
+    "line_id": "10",
+    "reason": "Querschliff matches order item 40 (Querschliff Probe)."
+   },
+   {
+    "confidence": "high",
+    "item_no": 50,
+    "line_id": "5.2",
+    "reason": "Furnierniederlegung 50 % matches order item 50 (Furnier niederlegen, Anteil 50 %)."
+   },
+   {
+    "confidence": "high",
+    "item_no": 60,
+    "line_id": "2",
+    "reason": "Transport 25 % matches order item 60 (Transport Werkstatt, Anteil 25 %)."
+   },
+   {
+    "confidence": "high",
+    "item_no": 70,
+    "line_id": "7.1",
+    "reason": "Sofa um 1780 Reinigung der Oberfläche matches order item 70 (Oberflächenreinigung)."
+   },
+   {
+    "confidence": "low",
+    "item_no": 80,
+    "line_id": "7.2",
+    "reason": "Ergänzung eines Beines matches order item 80 (Bein ergänzen), the only leg item on the order. The line does not name the sofa, and its numbering sits under line 7 (Neorokokosofa), so this should be checked."
+   },
+   {
+    "confidence": "high",
+    "item_no": 90,
+    "line_id": "7.3",
+    "reason": "Abnahme der rotbraunen Fassung 50 % matches order item 90; the reddish-brown finish appears only on that item."
+   },
+   {
+    "confidence": "high",
+    "item_no": 100,
+    "line_id": "9.1",
+    "reason": "Neorokokosofa konstruktive Ertüchtigung matches order item 100 (konstruktive Sicherung)."
+   },
+   {
+    "confidence": "high",
+    "item_no": 110,
+    "line_id": "9.2",
+    "reason": "Reinigung, Fassungssicherung 50 % matches order item 110 (Neorokokosofa Reinigung und Fassungssicherung, Anteil 50 %)."
+   },
+   {
+    "confidence": "high",
+    "item_no": null,
+    "line_id": "9990",
+    "reason": "Mindermengenzuschlag (minimum-quantity surcharge) is not an order item and must not be matched to one."
+   }
+  ]
+ },
+ "prompt": "Supplier: Restaurierungswerkstatt Voigt\nInvoice RE-1006-2026, purchase order 4500000192\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"7\",\n  \"description\": \"Aussetzen der Kanten Neorokokosofa laut N2\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"400\"\n },\n {\n  \"line_id\": \"8\",\n  \"description\": \"Aussetzen der Kanten am Sofa um 1780 laut N2\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"240\"\n },\n {\n  \"line_id\": \"9\",\n  \"description\": \"Analyse Pigment\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"120\"\n },\n {\n  \"line_id\": \"10\",\n  \"description\": \"Querschliff\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"70\"\n },\n {\n  \"line_id\": \"5.2\",\n  \"description\": \"Furnierniederlegung 50 %\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"140\"\n },\n {\n  \"line_id\": \"2\",\n  \"description\": \"Transport 25 %\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"400\"\n },\n {\n  \"line_id\": \"7.1\",\n  \"description\": \"Sofa um 1780 Reinigung der Oberfläche\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"280\"\n },\n {\n  \"line_id\": \"7.2\",\n  \"description\": \"Konstruktive Ertüchtigung, Ergänzung eines Beines\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"480\"\n },\n {\n  \"line_id\": \"7.3\",\n  \"description\": \"Abnahme der rotbraunen Fassung 50 %\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"1600\"\n },\n {\n  \"line_id\": \"9.1\",\n  \"description\": \"Neorokokosofo konstruktive Ertüchtigung\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"400\"\n },\n {\n  \"line_id\": \"9.2\",\n  \"description\": \"Reinigung, Fassungssicherung 50 %\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"1200\"\n },\n {\n  \"line_id\": \"9990\",\n  \"description\": \"Mindermengenzuschlag\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"15\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Kanten Neorokokosofa aussetzen (Pos. N2)\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"400\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Kanten Sofa um 1780 aussetzen (Pos. N2)\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"240\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 30,\n  \"description\": \"Pigmentanalyse\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"120\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 40,\n  \"description\": \"Querschliff Probe\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"70\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 50,\n  \"description\": \"Furnier niederlegen, Anteil 50 %\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"140\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 60,\n  \"description\": \"Transport Werkstatt, Anteil 25 %\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"400\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 70,\n  \"description\": \"Sofa um 1780: Oberflaechenreinigung\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"280\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 80,\n  \"description\": \"Sofa um 1780: Bein ergaenzen, konstruktive Sicherung\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"480\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 90,\n  \"description\": \"Sofa um 1780: rotbraune Fassung abnehmen, Anteil 50 %\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"1600\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 100,\n  \"description\": \"Neorokokosofa: konstruktive Sicherung\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"400\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 110,\n  \"description\": \"Neorokokosofa: Reinigung und Fassungssicherung, Anteil 50 %\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"1200\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 120,\n  \"description\": \"Neorokokosofa: Polsterung erneuern\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"400\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ]
+}

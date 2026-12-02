@@ -1,0 +1,28 @@
+{
+ "case": "01.10a-extra_line",
+ "cost_usd": 0.00034321000000000004,
+ "duration_ms": 2170,
+ "effort": null,
+ "key": "00b1a3ebdb0439d5",
+ "model": "haiku",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "1",
+    "reason": "Drehstuhl (swivel chair) matches Buerodrehstuhl, Bezug blau 10-301 (item 10). Same unit, price 218 and quantity 10 fit. Item 20 is a stackable visitor chair, not a swivel chair."
+   },
+   {
+    "confidence": "high",
+    "item_no": null,
+    "line_id": "9990",
+    "reason": "Mindermengenzuschlag is a small-quantity surcharge, not a product on the order. Returned as null per rules."
+   }
+  ]
+ },
+ "prompt": "Supplier: Bueromoebel Albers GmbH\nInvoice RE-0706-2026, purchase order 4500000163\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"1\",\n  \"description\": \"Drehstuhl\",\n  \"seller_item_id\": \"AL281982\",\n  \"quantity\": \"10\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"218\"\n },\n {\n  \"line_id\": \"9990\",\n  \"description\": \"Mindermengenzuschlag\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"15\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Buerodrehstuhl, Bezug blau 10-301\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"218\",\n  \"ordered\": \"10\",\n  \"received\": \"10\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Besucherstuhl stapelbar, Bezug blau 10-301\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"218\",\n  \"ordered\": \"10\",\n  \"received\": \"10\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ]
+}

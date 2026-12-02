@@ -1,0 +1,28 @@
+{
+ "case": "01.08a-extra_line",
+ "cost_usd": 0.0081621,
+ "duration_ms": 3802,
+ "effort": null,
+ "key": "c3db44715eecf845",
+ "model": "sonnet",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "low",
+    "item_no": 10,
+    "line_id": "0020",
+    "reason": "The line describes providing a central administration tool (Bereitstellung von Werkzeugen), which fits the license/monthly rental item 10 best. The wording 'Administration/Betreuung' could also point to maintenance item 20, and both items have the same price and quantity, so this is uncertain."
+   },
+   {
+    "confidence": "high",
+    "item_no": null,
+    "line_id": "9990",
+    "reason": "A minimum order quantity surcharge is a fee that is not on the purchase order."
+   }
+  ]
+ },
+ "prompt": "Supplier: Systemhaus Brandt GmbH\nInvoice RE-0506-2026, purchase order 4500000144\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"0020\",\n  \"description\": \"Zentrale Administrationslösung Bereitstellung von Werkzeugen zur Administration/Betreuung\",\n  \"seller_item_id\": \"519304\",\n  \"quantity\": \"12\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"197.89\"\n },\n {\n  \"line_id\": \"9990\",\n  \"description\": \"Mindermengenzuschlag\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"15\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Lizenz Admin-Werkzeug (zentrale Verwaltung), Monatsmiete\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"197.89\",\n  \"ordered\": \"12\",\n  \"received\": \"12\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Wartung Admin-Werkzeug, Monatspauschale\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"197.89\",\n  \"ordered\": \"12\",\n  \"received\": \"12\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ]
+}

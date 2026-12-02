@@ -1,0 +1,28 @@
+{
+ "case": "01.08a-split",
+ "cost_usd": 0.0090741,
+ "duration_ms": 4337,
+ "effort": null,
+ "key": "0b3c5d7e771f0406",
+ "model": "sonnet",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "low",
+    "item_no": 10,
+    "line_id": "0020-1",
+    "reason": "\"Zentrale Administrationslösung / Bereitstellung von Werkzeugen\" matches the central admin tool license (monthly rent) better than the maintenance item. The wording doesn't clearly say which item, so confidence is low."
+   },
+   {
+    "confidence": "low",
+    "item_no": 10,
+    "line_id": "0020-2",
+    "reason": "This line is identical to 0020-1 and is probably a split delivery of the same license item. The text could also point to maintenance (item 20), so confidence is low."
+   }
+  ]
+ },
+ "prompt": "Supplier: Systemhaus Brandt GmbH\nInvoice RE-0502-2026, purchase order 4500000140\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"0020-1\",\n  \"description\": \"Zentrale Administrationslösung Bereitstellung von Werkzeugen zur Administration/Betreuung\",\n  \"seller_item_id\": \"519304\",\n  \"quantity\": \"6\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"197.89\"\n },\n {\n  \"line_id\": \"0020-2\",\n  \"description\": \"Zentrale Administrationslösung Bereitstellung von Werkzeugen zur Administration/Betreuung\",\n  \"seller_item_id\": \"519304\",\n  \"quantity\": \"6\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"197.89\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Lizenz Admin-Werkzeug (zentrale Verwaltung), Monatsmiete\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"197.89\",\n  \"ordered\": \"12\",\n  \"received\": \"12\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Wartung Admin-Werkzeug, Monatspauschale\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"197.89\",\n  \"ordered\": \"12\",\n  \"received\": \"12\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ]
+}

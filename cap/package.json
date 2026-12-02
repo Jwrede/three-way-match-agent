@@ -1,0 +1,46 @@
+{
+  "name": "three-way-match-erp",
+  "version": "0.1.0",
+  "private": true,
+  "description": "SAP CAP purchasing and invoice verification service of a fictitious buyer (OData V4), used as the ERP side of three-way-match-agent",
+  "license": "MIT",
+  "dependencies": {
+    "@sap/cds": "^10",
+    "@cap-js/sqlite": "^3",
+    "express": "^4"
+  },
+  "scripts": {
+    "start": "cds-serve"
+  },
+  "cds": {
+    "requires": {
+      "db": {
+        "kind": "sqlite",
+        "credentials": {
+          "url": ":memory:"
+        }
+      },
+      "auth": {
+        "kind": "mocked",
+        "users": {
+          "agent": {
+            "password": "agent",
+            "roles": [
+              "APAgent"
+            ]
+          },
+          "clerk": {
+            "password": "clerk",
+            "roles": [
+              "APClerk"
+            ]
+          },
+          "viewer": {
+            "password": "viewer",
+            "roles": []
+          }
+        }
+      }
+    }
+  }
+}

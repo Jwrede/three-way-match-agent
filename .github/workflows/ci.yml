@@ -1,0 +1,45 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+  schedule:
+    - cron: "41 6 * * 1"
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.10", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - name: CAP invoice service (npm ci)
+        working-directory: cap
+        run: npm ci --no-audit --no-fund
+      - run: pip install -e .[dev]
+      - name: cases and ERP seed data are generated from the official XRechnung test invoices
+        run: |
+          python eval/make_cases.py
+          git diff --exit-code -- eval cap/db/data
+      - name: tests (parser, matcher guard, ERP rules and roles over OData, pipeline)
+        run: pytest -v
+      - name: measurement replay against the CAP service must reproduce the committed results
+        run: |
+          three-way-match measure --config rules --config haiku --config sonnet --config opus --config haiku+low --config sonnet+low --config opus+low --out /tmp/results
+          for f in summary.json rules haiku sonnet opus haiku+low sonnet+low opus+low; do [ "$f" = summary.json ] || f="$f.jsonl"; diff -u "results/$f" "/tmp/results/$f"; done
+      - name: README tables match the results
+        run: |
+          three-way-match report > /tmp/report.md
+          python scripts/check_readme.py /tmp/report.md
+      - name: example (one invoice through agent, review queue and clerk decision)
+        run: scripts/example.sh

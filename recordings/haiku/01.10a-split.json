@@ -1,0 +1,28 @@
+{
+ "case": "01.10a-split",
+ "cost_usd": 0.0007221100000000001,
+ "duration_ms": 5459,
+ "effort": null,
+ "key": "f69c7cdce9ad1e73",
+ "model": "haiku",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "1-1",
+    "reason": "\"Drehstuhl\" is a swivel chair, which matches order item 10 (Buerodrehstuhl, Bezug blau 10-301). Order item 20 is a stackable visitor chair, not a swivel chair. Price (218) and unit (XPP) agree. The invoice does not state the blue fabric, but no other order item is a swivel chair."
+   },
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "1-2",
+    "reason": "Same product as line 1-1: \"Drehstuhl\" matches order item 10 (Buerodrehstuhl). Price (218) and unit (XPP) agree. This is a split delivery: 5 + 5 = 10 units, which equals the ordered quantity of item 10 and leaves nothing over-invoiced."
+   }
+  ]
+ },
+ "prompt": "Supplier: Bueromoebel Albers GmbH\nInvoice RE-0702-2026, purchase order 4500000159\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"1-1\",\n  \"description\": \"Drehstuhl\",\n  \"seller_item_id\": \"AL281982\",\n  \"quantity\": \"5\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"218\"\n },\n {\n  \"line_id\": \"1-2\",\n  \"description\": \"Drehstuhl\",\n  \"seller_item_id\": \"AL281982\",\n  \"quantity\": \"5\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"218\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Buerodrehstuhl, Bezug blau 10-301\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"218\",\n  \"ordered\": \"10\",\n  \"received\": \"10\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Besucherstuhl stapelbar, Bezug blau 10-301\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"218\",\n  \"ordered\": \"10\",\n  \"received\": \"10\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-haiku-5-5"
+ ]
+}

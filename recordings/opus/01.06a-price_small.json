@@ -1,0 +1,58 @@
+{
+ "case": "01.06a-price_small",
+ "cost_usd": 0.0293562,
+ "duration_ms": 5787,
+ "effort": null,
+ "key": "be7344cb6a3e7418",
+ "model": "opus",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "8000593202",
+    "reason": "Servicegebühren A = Leistungsschein A; price 17.24 matches."
+   },
+   {
+    "confidence": "high",
+    "item_no": 20,
+    "line_id": "8000612340",
+    "reason": "Servicegebühren B = Leistungsschein B. Price differs: invoice 16954.63 vs order 16704.07 (+250.56), so the price needs checking."
+   },
+   {
+    "confidence": "high",
+    "item_no": 30,
+    "line_id": "8000619834",
+    "reason": "Servicegebühren C = Leistungsschein C; price 5.21 matches."
+   },
+   {
+    "confidence": "high",
+    "item_no": 40,
+    "line_id": "8000619863",
+    "reason": "Servicegebühren D = Leistungsschein D; price 282.36 matches."
+   },
+   {
+    "confidence": "high",
+    "item_no": 50,
+    "line_id": "8000613563",
+    "reason": "Servicegebühren E = Leistungsschein E; price 386.68 matches."
+   },
+   {
+    "confidence": "high",
+    "item_no": 60,
+    "line_id": "8000648582",
+    "reason": "Servicegebühren F = Leistungsschein F; price 535.11 matches."
+   },
+   {
+    "confidence": "high",
+    "item_no": 70,
+    "line_id": "8000648584",
+    "reason": "Servicegebühren G = Leistungsschein G. Item 80 (H) has the same price, but the letter G decides it."
+   }
+  ]
+ },
+ "prompt": "Supplier: Netzwerk Service Lindner AG\nInvoice RE-0404-2026, purchase order 4500000132\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"8000593202\",\n  \"description\": \"Servicegebühren A\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"MON\",\n  \"net_price\": \"17.24\"\n },\n {\n  \"line_id\": \"8000612340\",\n  \"description\": \"Servicegebühren B\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"MON\",\n  \"net_price\": \"16954.63\"\n },\n {\n  \"line_id\": \"8000619834\",\n  \"description\": \"Servicegebühren C\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"MON\",\n  \"net_price\": \"5.21\"\n },\n {\n  \"line_id\": \"8000619863\",\n  \"description\": \"Servicegebühren D\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"MON\",\n  \"net_price\": \"282.36\"\n },\n {\n  \"line_id\": \"8000613563\",\n  \"description\": \"Servicegebühren E\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"MON\",\n  \"net_price\": \"386.68\"\n },\n {\n  \"line_id\": \"8000648582\",\n  \"description\": \"Servicegebühren F\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"MON\",\n  \"net_price\": \"535.11\"\n },\n {\n  \"line_id\": \"8000648584\",\n  \"description\": \"Servicegebühren G\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"MON\",\n  \"net_price\": \"306.05\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Betriebsservice Rechenzentrum, Leistungsschein A (Monat)\",\n  \"unit\": \"MON\",\n  \"net_price\": \"17.24\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Betriebsservice Rechenzentrum, Leistungsschein B (Monat)\",\n  \"unit\": \"MON\",\n  \"net_price\": \"16704.07\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 30,\n  \"description\": \"Betriebsservice Rechenzentrum, Leistungsschein C (Monat)\",\n  \"unit\": \"MON\",\n  \"net_price\": \"5.21\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 40,\n  \"description\": \"Betriebsservice Rechenzentrum, Leistungsschein D (Monat)\",\n  \"unit\": \"MON\",\n  \"net_price\": \"282.36\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 50,\n  \"description\": \"Betriebsservice Rechenzentrum, Leistungsschein E (Monat)\",\n  \"unit\": \"MON\",\n  \"net_price\": \"386.68\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 60,\n  \"description\": \"Betriebsservice Rechenzentrum, Leistungsschein F (Monat)\",\n  \"unit\": \"MON\",\n  \"net_price\": \"535.11\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 70,\n  \"description\": \"Betriebsservice Rechenzentrum, Leistungsschein G (Monat)\",\n  \"unit\": \"MON\",\n  \"net_price\": \"306.05\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 80,\n  \"description\": \"Betriebsservice Rechenzentrum, Leistungsschein H (Monat)\",\n  \"unit\": \"MON\",\n  \"net_price\": \"306.05\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-opus-5-5"
+ ]
+}

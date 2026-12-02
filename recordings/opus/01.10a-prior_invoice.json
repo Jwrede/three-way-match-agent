@@ -1,0 +1,22 @@
+{
+ "case": "01.10a-prior_invoice",
+ "cost_usd": 0.0241482,
+ "duration_ms": 8663,
+ "effort": null,
+ "key": "708534f7beda0d77",
+ "model": "opus",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "low",
+    "item_no": 10,
+    "line_id": "1",
+    "reason": "'Drehstuhl' (swivel chair) matches item 10, the office swivel chair, not item 20, the stackable visitor chair. But all 10 chairs on item 10 are already invoiced, so 10 more would be billed against 10 ordered and received. This could be a duplicate. Item 20 is received and still unbilled at the same price, so the supplier may have used the wrong description. Check with the supplier before posting."
+   }
+  ]
+ },
+ "prompt": "Supplier: Bueromoebel Albers GmbH\nInvoice RE-0707-2026, purchase order 4500000164\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"1\",\n  \"description\": \"Drehstuhl\",\n  \"seller_item_id\": \"AL281982\",\n  \"quantity\": \"10\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"218\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Buerodrehstuhl, Bezug blau 10-301\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"218\",\n  \"ordered\": \"10\",\n  \"received\": \"10\",\n  \"invoiced_before\": \"10\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Besucherstuhl stapelbar, Bezug blau 10-301\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"218\",\n  \"ordered\": \"10\",\n  \"received\": \"10\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-opus-5-5"
+ ]
+}

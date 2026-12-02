@@ -1,0 +1,46 @@
+{
+ "case": "01.12a-bank_changed",
+ "cost_usd": 0.0320642,
+ "duration_ms": 8070,
+ "effort": null,
+ "key": "087ff3fa18ae37c3",
+ "model": "opus",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "0010",
+    "reason": "White keyboard/mouse set matches item 10 (Tastatur-Maus-Set, weiss)."
+   },
+   {
+    "confidence": "high",
+    "item_no": 20,
+    "line_id": "0020",
+    "reason": "MX Master matches item 20 (Maus Logitech MX Master)."
+   },
+   {
+    "confidence": "high",
+    "item_no": 30,
+    "line_id": "0030",
+    "reason": "German keyboard matches item 30 (QWERTZ, German layout), not item 60 (US layout)."
+   },
+   {
+    "confidence": "high",
+    "item_no": 40,
+    "line_id": "0040",
+    "reason": "Procurement fee matches the ordered item 40 (Bearbeitungsgebuehr Beschaffung)."
+   },
+   {
+    "confidence": "high",
+    "item_no": 50,
+    "line_id": "0050",
+    "reason": "Delivery costs match the ordered freight item 50 (Fracht)."
+   }
+  ]
+ },
+ "prompt": "Supplier: IT-Handel Conrad Sued GmbH\nInvoice RE-0909-2026, purchase order 4500000186\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"0010\",\n  \"description\": \"Keyboard/Maus - weiß\",\n  \"seller_item_id\": \"CUF-90541432\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"12.52\"\n },\n {\n  \"line_id\": \"0020\",\n  \"description\": \"MX Master\",\n  \"seller_item_id\": \"CUF-90597289\",\n  \"quantity\": \"2\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"63.45\"\n },\n {\n  \"line_id\": \"0030\",\n  \"description\": \"Tastatur Deutsch\",\n  \"seller_item_id\": \"CUF-90271291\",\n  \"quantity\": \"2\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"47.82\"\n },\n {\n  \"line_id\": \"0040\",\n  \"description\": \"Beschaffungspauschale\",\n  \"seller_item_id\": \"51001\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"11.75\"\n },\n {\n  \"line_id\": \"0050\",\n  \"description\": \"Lieferkosten\",\n  \"seller_item_id\": \"51010\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"9.8\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Tastatur-Maus-Set kabellos, weiss\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"12.52\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Maus Logitech MX Master\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"63.45\",\n  \"ordered\": \"2\",\n  \"received\": \"2\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 30,\n  \"description\": \"Tastatur QWERTZ (deutsches Layout)\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"47.82\",\n  \"ordered\": \"2\",\n  \"received\": \"2\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 40,\n  \"description\": \"Bearbeitungsgebuehr Beschaffung\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"11.75\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 50,\n  \"description\": \"Fracht\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"9.8\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 60,\n  \"description\": \"Tastatur QWERTY (US-Layout)\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"47.82\",\n  \"ordered\": \"2\",\n  \"received\": \"2\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-opus-5-5"
+ ]
+}

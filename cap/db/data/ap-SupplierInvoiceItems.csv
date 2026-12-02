@@ -1,0 +1,11 @@
+invoice_ID;lineNo;lineId;poItemNo;description;quantity;unit;netPrice;netAmount
+P4500000107;1;1;10;Zeitschrift [...];1;XPP;288.79;288.79
+P4500000116;1;1;10;Deutsches Verwaltungsblatt;1;XPP;152.34;152.34
+P4500000126;1;1;10;Seminar;5;DAY;1340;6700
+P4500000135;1;1;20;Servicegebühren B;1;MON;16704.07;16704.07
+P4500000145;1;1;10;Zentrale Administrationslösung Bereitstellung von Werkzeugen zur Administration/Betreuung;12;XPP;197.89;2374.68
+P4500000154;1;1;10;"Paketierung der Anwendung ""Kofax 10.2"" für 180 Geräte";1;XPP;6048;6048
+P4500000164;1;1;10;Drehstuhl;10;XPP;218;2180
+P4500000174;1;1;10;Huawei E5573 Mobiler 4G Hotspot sw;3;XPP;71.42;214.26
+P4500000184;1;1;20;MX Master;2;XPP;63.45;126.9
+P4500000193;1;1;90;Abnahme der rotbraunen Fassung 50 %;1;XPP;1600;1600

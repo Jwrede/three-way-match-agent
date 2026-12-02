@@ -1,0 +1,28 @@
+{
+ "case": "01.01a-freetext",
+ "cost_usd": 0.023924,
+ "duration_ms": 4160,
+ "effort": null,
+ "key": "502bab97510ec8cb",
+ "model": "opus",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "Zeitschrift [...]",
+    "reason": "Journal billing; the only journal subscription on the order is item 10 (Abo Fachzeitschrift Verwaltung). The description is cut off, but the product type, unit, quantity and price all match."
+   },
+   {
+    "confidence": "high",
+    "item_no": 20,
+    "line_id": "Porto + Versandkosten",
+    "reason": "Postage/shipping costs are ordered as item 20 (Versandpauschale Abo). Item 30 has the same price, but it is a special issue, not shipping."
+   }
+  ]
+ },
+ "prompt": "Supplier: Fachverlag Kappel KG\nInvoice RE-0101-2026, purchase order 4500000102\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"Zeitschrift [...]\",\n  \"description\": \"Zeitschrift [...]\",\n  \"seller_item_id\": \"246\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"288.79\"\n },\n {\n  \"line_id\": \"Porto + Versandkosten\",\n  \"description\": \"Porto + Versandkosten\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"26.07\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Abo Fachzeitschrift Verwaltung, Jahresbezug Inland\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"288.79\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Versandpauschale Abo\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"26.07\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 30,\n  \"description\": \"Sonderheft Vergaberecht (Abo-Beilage)\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"26.07\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-opus-5-5"
+ ]
+}

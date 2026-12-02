@@ -1,0 +1,52 @@
+{
+ "case": "01.12a-extra_line",
+ "cost_usd": 0.0110741,
+ "duration_ms": 4880,
+ "effort": null,
+ "key": "bdfb62c84046a5c7",
+ "model": "sonnet",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "high",
+    "item_no": 10,
+    "line_id": "0010",
+    "reason": "Keyboard/mouse set, white matches Tastatur-Maus-Set weiss."
+   },
+   {
+    "confidence": "high",
+    "item_no": 20,
+    "line_id": "0020",
+    "reason": "MX Master mouse matches Maus Logitech MX Master."
+   },
+   {
+    "confidence": "high",
+    "item_no": 30,
+    "line_id": "0030",
+    "reason": "Tastatur Deutsch equals QWERTZ German layout, not the US layout item 60."
+   },
+   {
+    "confidence": "high",
+    "item_no": 40,
+    "line_id": "0040",
+    "reason": "Beschaffungspauschale corresponds to Bearbeitungsgebuehr Beschaffung (procurement handling fee), same price."
+   },
+   {
+    "confidence": "high",
+    "item_no": 50,
+    "line_id": "0050",
+    "reason": "Lieferkosten (delivery costs) corresponds to Fracht (freight)."
+   },
+   {
+    "confidence": "high",
+    "item_no": null,
+    "line_id": "9990",
+    "reason": "Minimum quantity surcharge is not on the order."
+   }
+  ]
+ },
+ "prompt": "Supplier: IT-Handel Conrad Sued GmbH\nInvoice RE-0906-2026, purchase order 4500000183\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"0010\",\n  \"description\": \"Keyboard/Maus - weiß\",\n  \"seller_item_id\": \"CUF-90541432\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"12.52\"\n },\n {\n  \"line_id\": \"0020\",\n  \"description\": \"MX Master\",\n  \"seller_item_id\": \"CUF-90597289\",\n  \"quantity\": \"2\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"63.45\"\n },\n {\n  \"line_id\": \"0030\",\n  \"description\": \"Tastatur Deutsch\",\n  \"seller_item_id\": \"CUF-90271291\",\n  \"quantity\": \"2\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"47.82\"\n },\n {\n  \"line_id\": \"0040\",\n  \"description\": \"Beschaffungspauschale\",\n  \"seller_item_id\": \"51001\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"11.75\"\n },\n {\n  \"line_id\": \"0050\",\n  \"description\": \"Lieferkosten\",\n  \"seller_item_id\": \"51010\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"9.8\"\n },\n {\n  \"line_id\": \"9990\",\n  \"description\": \"Mindermengenzuschlag\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"15\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"Tastatur-Maus-Set kabellos, weiss\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"12.52\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Maus Logitech MX Master\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"63.45\",\n  \"ordered\": \"2\",\n  \"received\": \"2\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 30,\n  \"description\": \"Tastatur QWERTZ (deutsches Layout)\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"47.82\",\n  \"ordered\": \"2\",\n  \"received\": \"2\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 40,\n  \"description\": \"Bearbeitungsgebuehr Beschaffung\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"11.75\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 50,\n  \"description\": \"Fracht\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"9.8\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 60,\n  \"description\": \"Tastatur QWERTY (US-Layout)\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"47.82\",\n  \"ordered\": \"2\",\n  \"received\": \"2\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-sonnet-5-5"
+ ]
+}

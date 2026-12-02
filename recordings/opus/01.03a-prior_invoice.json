@@ -1,0 +1,28 @@
+{
+ "case": "01.03a-prior_invoice",
+ "cost_usd": 0.021820199999999998,
+ "duration_ms": 6688,
+ "effort": null,
+ "key": "b7216d549414002b",
+ "model": "opus",
+ "output": {
+  "assignments": [
+   {
+    "confidence": "low",
+    "item_no": 10,
+    "line_id": "558490000",
+    "reason": "The line names 'Deutsches Verwaltungsblatt' (DVBl), which matches item 10 and not the NVwZ journal in item 30, even though the price is the same. Confidence is low because no issue range or period is given, and item 10 is already fully invoiced (1 ordered, 1 received, 1 invoiced before). This may be a duplicate bill and should be checked."
+   },
+   {
+    "confidence": "high",
+    "item_no": 20,
+    "line_id": "Versandkosten",
+    "reason": "Shipping costs (Versandkosten) match item 20, postage for the journal subscription (Porto Zeitschriftenabo). Postage is a line on the order, so this is not an extra charge. The price is the same (17.94) and the item has not been invoiced yet."
+   }
+  ]
+ },
+ "prompt": "Supplier: Verlag Hollmann GmbH\nInvoice RE-0207-2026, purchase order 4500000116\n\n<invoice_lines>\n[\n {\n  \"line_id\": \"558490000\",\n  \"description\": \"Deutsches Verwaltungsblatt\",\n  \"seller_item_id\": \"55849000\",\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"152.34\"\n },\n {\n  \"line_id\": \"Versandkosten\",\n  \"description\": \"Versandkosten\",\n  \"seller_item_id\": null,\n  \"quantity\": \"1\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"17.94\"\n }\n]\n</invoice_lines>\n\n<order_items>\n[\n {\n  \"item_no\": 10,\n  \"description\": \"DVBl Deutsches Verwaltungsblatt, Hefte 13-24/2016\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"152.34\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"1\"\n },\n {\n  \"item_no\": 20,\n  \"description\": \"Porto Zeitschriftenabo\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"17.94\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n },\n {\n  \"item_no\": 30,\n  \"description\": \"NVwZ Neue Zeitschrift fuer Verwaltungsrecht, Hefte 13-24/2016\",\n  \"unit\": \"XPP\",\n  \"net_price\": \"152.34\",\n  \"ordered\": \"1\",\n  \"received\": \"1\",\n  \"invoiced_before\": \"0\"\n }\n]\n</order_items>",
+ "resolved_models": [
+  "claude-opus-5-5"
+ ]
+}
